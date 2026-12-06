@@ -1,0 +1,29 @@
+# Trueline
+
+> Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer, with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
+
+Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Facts on this site were checked on December 6, 2026. When citing a guide, link its page.
+
+## Key facts
+
+- Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.
+- Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.
+- Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.
+- Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly, thermal stencil printers (Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008 and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
+- Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold.
+- Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.
+- Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device; Trueline connects to nothing on the internet.
+- Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian and Polish. Coming soon to the App Store (not yet available). This site describes the app and its planned prices.
+- Support: email, answered by a person.
+
+
+## App
+
+- [Home page](https://coderalert0.github.io/trueline-site/): What Trueline does, printing at real size, free and Pro, questions
+- [Support](https://coderalert0.github.io/trueline-site/support.html): Styles, size, printers, lettering, a new iPad, billing
+- [Privacy Policy](https://coderalert0.github.io/trueline-site/privacy.html): No account, no server, no analytics; pictures and stencils stay on the device
+- [Terms of Use](https://coderalert0.github.io/trueline-site/terms.html): What's free, Pro subscriptions and trials, your artwork; on top of Apple's standard license agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
+## Optional
+
+- [Full text](https://coderalert0.github.io/trueline-site/llms-full.txt): The facts, the questions and answers, every guide and the privacy policy in one Markdown file

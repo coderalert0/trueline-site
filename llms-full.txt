@@ -1,0 +1,163 @@
+# Trueline
+
+> Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer, with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
+
+Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Checked on December 6, 2026. Source: https://coderalert0.github.io/trueline-site/
+
+## Key facts
+
+- Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.
+- Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.
+- Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.
+- Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly, thermal stencil printers (Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008 and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
+- Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold.
+- Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.
+- Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device; Trueline connects to nothing on the internet.
+- Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian and Polish. Coming soon to the App Store (not yet available). This site describes the app and its planned prices.
+- Support: email, answered by a person.
+
+## Questions and answers
+
+### Is Trueline free?
+
+Yes. Making stencils in every style is free and unlimited, with touch-ups, lettering and try on skin, and you can print or export 3 a week, with no account and no credits. Trueline Pro ($7.99 a month or $49.99 a year, with a week free on the yearly plan) makes printing and exporting unlimited.
+
+### Does it change my design?
+
+No. Trueline traces the lines in your picture; it doesn't redraw it or invent detail. Line art keeps a drawing exactly as drawn, and you can touch up anything by hand.
+
+### Which printers work?
+
+Any AirPrint printer (an inkjet with stencil ink, or a laser for a thermal copier), and thermal stencil printers through their own app: Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008, VEVOR and others. Trueline sends them an image exactly as wide as their paper, so printing at 100% keeps the size.
+
+### Will it print at the size I set?
+
+Yes, at 100% (Actual size). The ruler on every sheet shows whether your printer kept the size; if it didn't, print the size-check page once, measure its square and enter the length, and every later print is corrected.
+
+### Can I print a back piece or a sleeve?
+
+Yes. Pieces bigger than your paper are split across sheets with overlap and crosshairs, labelled A1, A2 and so on, and you can print any one sheet again. Roll printers get one long strip.
+
+### Does purple preview ink print purple?
+
+No. Settings › Preview ink colours the stencil on screen only, like the paper you'll see. Prints and exports are always black lines, which thermal printers and copiers need.
+
+### Can I use my Procreate drawings?
+
+Yes. Share a drawing from Procreate (or Clip Studio, Files or Mail) as PNG, JPEG, PSD or PDF and choose Trueline, or copy it and paste it into the library.
+
+### Does it work without internet?
+
+Yes. Everything, including background removal, runs on your device. Trueline connects to nothing on the internet.
+
+### How do I cancel Trueline Pro?
+
+Pro is billed by Apple. On your iPad or iPhone: Settings › your name › Subscriptions › Trueline, and cancel at least 24 hours before the current period ends. Your stencils stay.
+
+### Which devices and languages?
+
+iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian and Polish.
+
+---
+
+# Trueline support
+
+Source page: https://coderalert0.github.io/trueline-site/support.html
+
+A person reads and answers every email. Write to laddothis@gmail.com with what happened, your iPad or iPhone model and, for printing, your printer's make and model. Settings › Email support in the app fills in the app version and your device for you.
+
+## Stencils
+
+### Which style should I use?
+Line art for a drawing, flash or lettering you want exactly as drawn. Outline for a photo. Shading zones to add the borders of light, mid and dark areas, and Hatching to add hatching (or dots, with Dots instead of lines) in the shadows. Save the settings you like as a preset.
+
+### The stencil is too busy, or too gritty
+Lower Detail for fewer, cleaner lines, raise Clean up specks to remove small marks, and use Smooth lines for jagged or gritty edges from pencil grain or phone photos. For a busy photo, turn on Remove background. Anything left over can be erased with Touch up.
+
+### Lines are too thin or too heavy
+Line weight makes every line bolder or thinner; under it, Trueline shows how wide the lines will be on skin in millimetres at the size you set. Darkness makes lines heavier and more numerous.
+
+### How do I make lettering?
+Tap + › Lettering, type the words, pick a font, choose outline or solid letters and arch them up or down. The + at the end of the fonts adds your own font file (.ttf or .otf) from a type foundry, Dafont or Files; touch and hold your font to remove it.
+
+## Size and printing
+
+### My print came out the wrong size
+Print at 100% (Actual size) in your printer's app, not Fit to page. Every sheet has a ruler to check. If it's still off, open Print › Check print size › Print a size-check page, measure its square and enter what you measured: every later print is corrected for that printer.
+
+### How do I print on my thermal printer?
+In Print, choose your printer under Printer, then Share PDF or the image to the printer's own app (Phomemo, Brother iPrint&Scan and others) and print at 100%. If your printer needs a mirrored image, turn on Flip for this printer in Print.
+
+### The stencil blobs or smears on my thermal printer
+Big solid black areas are hard for thermal printers. Turn on Hollow out solid black, or use Touch up › Hollow on one area, and print a test strip (Print › Print a test strip) to see which line weights, gaps and solid areas your printer and paper hold.
+
+### How do I print a piece bigger than my paper?
+Set its width and print: Trueline splits it across sheets with overlap and crosshairs, labelled A1, A2 and so on. Any one sheet can be printed again on its own. Roll printers such as the Phomemo TA81 get one long strip.
+
+### Can I send it to Procreate or a cutting machine?
+Export › SVG gives the lines as vector shapes at their real size. PNG, JPEG and PDF carry their real size too, so apps that read it open them at the size you set.
+
+## Your stencils
+
+### How do I move my stencils to a new iPad?
+Your stencils are part of your device's own backup, so restoring a new iPad or iPhone from an iCloud or computer backup brings them. You can also export any stencil as PNG or PDF to Files.
+
+### Where are my pictures sent?
+Nowhere. Trueline processes everything on your device, including background removal, and connects to nothing on the internet.
+
+## Trueline Pro and billing
+
+### How do I cancel?
+Trueline Pro is billed by Apple. On your iPad or iPhone: Settings › your name › Subscriptions › Trueline, then Cancel Subscription, at least 24 hours before the current period ends. Pro stays on until then.
+
+### How do I get a refund?
+Apple handles refunds for App Store purchases: go to reportaproblem.apple.com, sign in with your Apple Account and choose the purchase.
+
+### I bought Pro. How do I get it on another device?
+Purchases belong to your Apple Account. Sign in with the same Apple Account and tap Restore purchases in Trueline's Settings.
+
+### What do I keep if Pro ends?
+Every stencil. Making stencils stays free and unlimited, and printing and exporting go back to 3 a week.
+
+
+---
+
+# Trueline privacy policy
+
+Source page: https://coderalert0.github.io/trueline-site/privacy.html
+
+Effective December 6, 2026.
+Trueline is a tattoo stencil maker for iPad and iPhone. It's built so your art stays yours: there's no account, no server, no analytics and no advertising, Trueline contains no third-party code, and it connects to nothing on the internet. Nothing about you, your pictures or your stencils is sent to us.
+
+## Pictures and the camera
+You choose which pictures Trueline sees: one you pick from Photos or Files, paste, share from another app, or take with the camera. Turning a picture into a stencil, removing its background, finding faces for portrait detail and straightening a drawing on paper all happen on your device, with Apple's on-device frameworks. With your permission, Trueline uses the camera to photograph a drawing or a reference, and the spot on the skin for Try on skin.
+
+## What stays on your device
+- Your stencils: the pictures you bring in, your stencils and their settings, touch-ups, lettering and names.
+- Fonts you add: font files you add for lettering, kept for Trueline alone.
+- Settings: units, paper, printer and its size correction, presets and other choices.
+These are stored in Trueline's files on your device and are included in your device's own iCloud or computer backup, as Apple provides for every app's files.
+
+## Photos you save
+With your permission, Trueline adds the stencils and mock-ups you choose to save to your photo library. It doesn't read your library; pictures come in only through the picker, one at a time.
+
+## Printing and files you share
+When you print, iOS sends the page to the printer you choose. When you share a stencil, a mock-up or a PDF to a printer's app, Mail, Messages, AirDrop or Files, you choose where it goes; Trueline only creates the file. An email to support includes the app version, the device model, the iOS version and whether you have Pro, so we can help; you can delete that line before sending.
+
+## Notifications
+If you allow notifications, Trueline uses them only to remind you 2 days before a Trueline Pro free trial turns into a charge.
+
+## Purchases
+Trueline Pro is sold and billed by Apple. Trueline learns only whether you have Pro, never your name or payment details.
+
+## What is not collected
+No account, no contact details, no identifiers, no analytics, no advertising, no tracking, and no data sold or shared with anyone. Trueline's privacy manifest declares that it collects no data and doesn't track you.
+
+## Children
+Trueline is a tool for tattoo artists and isn't directed to children. It collects no personal information from anyone.
+
+## Changes
+If this policy changes, the new version will be posted on this page with a new date.
+
+## Contact
+Questions about this policy: laddothis@gmail.com
