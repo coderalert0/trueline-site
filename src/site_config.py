@@ -38,7 +38,7 @@ GUIDE_NOTE = "Guides summarize public sources."
 CATEGORY = "DesignApplication"
 FEATURE_LIST = ["Four stencil styles: line art, outline, shading zones, hatching", "Dotwork shading", "Background removal on the device",
                 "Touch-up with finger or Apple Pencil", "Real size in inches or centimetres, with size rulers",
-                "Real-size printing with AirPrint and thermal printers' apps", "Big pieces split across sheets with overlap and crosshairs",
+                "Real-size printing with AirPrint and thermal printers' apps", "Big pieces split across sheets with overlap and crosshairs", "Several stencils on one sheet",
                 "Print size check and test strip", "PNG, JPEG, PDF and SVG export", "Lettering with your own fonts",
                 "Try on skin, curved round the limb", "Colour and grey guide", "Unlimited prints and exports (Pro)"]
 OFFERS = [("Trueline (free, unlimited stencils, 3 prints or exports a week)", "0"), ("Trueline Pro, monthly", "7.99"),
@@ -48,7 +48,7 @@ FACTS = [
     "Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.",
     "Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.",
     "Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly, thermal stencil printers (Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008 and others) get an image exactly as wide as their paper through their own app, and files carry their real size.",
-    "Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold.",
+    "Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold. Several stencils can share one sheet, each at its own size, and the size ruler can be turned off to save paper.",
     "Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.",
     "Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device; Trueline connects to nothing on the internet.",
     "Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian and Polish. " + STATUS,
