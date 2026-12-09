@@ -4,7 +4,7 @@ from datetime import date
 
 BASE = "https://coderalert0.github.io/trueline-site/"
 PREFIX = "/trueline-site/"
-APP_ID = ""   # the App Store Connect Apple ID (digits), once the record exists
+APP_ID = "6844987205"   # the App Store Connect Apple ID (digits)
 APP = f"https://apps.apple.com/us/app/id{APP_ID}" if APP_ID else ""
 NAME = "Trueline"
 APP_NAME = "Tattoo Stencil Maker: Trueline"
