@@ -12,7 +12,7 @@ Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer
 - Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
 - Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold. Several stencils can share one sheet, each at its own size, and the size ruler can be turned off to save paper.
 - Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.
-- Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device; Trueline connects to nothing on the internet.
+- Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device and never sent anywhere; the only internet request asks Apple whether the install came from an Apple search ad.
 - Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian, Polish and Dutch. On the App Store: https://apps.apple.com/us/app/id6844987205
 - Support: email, answered by a person.
 
@@ -56,7 +56,7 @@ Yes. Share a drawing from Procreate (or Clip Studio, Files or Mail) as PNG, JPEG
 
 ### Does it work without internet?
 
-Yes. Everything, including background removal, runs on your device. Trueline connects to nothing on the internet.
+Yes. Everything, including background removal, runs on your device; nothing needs a connection.
 
 ### How do I cancel Trueline Pro?
 
@@ -117,7 +117,7 @@ Export › SVG gives the lines as vector shapes at their real size. PNG, JPEG an
 Your stencils are part of your device's own backup, so restoring a new iPad or iPhone from an iCloud or computer backup brings them. You can also export any stencil as PNG or PDF to Files.
 
 ### Where are my pictures sent?
-Nowhere. Trueline processes everything on your device, including background removal, and connects to nothing on the internet.
+Nowhere. Trueline processes everything on your device, including background removal. Its only internet request asks Apple whether it was installed from an Apple search ad; your pictures never leave the device.
 
 ## Trueline Pro and billing
 
@@ -140,8 +140,8 @@ Every stencil. Making stencils stays free and unlimited, and printing and export
 
 Source page: https://coderalert0.github.io/trueline-site/privacy.html
 
-Effective December 10, 2026.
-Trueline is a tattoo stencil maker for iPad and iPhone. It's built so your art stays yours: there's no account, no server, no analytics and no advertising, Trueline contains no third-party code, and it connects to nothing on the internet. Nothing about you, your pictures or your stencils is sent to us.
+Effective December 11, 2026.
+Trueline is a tattoo stencil maker for iPad and iPhone. It's built so your art stays yours: there's no account, no server, no analytics and no advertising, and Trueline contains no third-party code. Its only internet request is to Apple, asking whether it was installed from an Apple search ad (below). Nothing about you, your pictures or your stencils is sent to us.
 
 ## Pictures and the camera
 You choose which pictures Trueline sees: one you pick from Photos or Files, paste, share from another app, or take with the camera. Turning a picture into a stencil, removing its background, finding faces for portrait detail and straightening a drawing on paper all happen on your device, with Apple's on-device frameworks. With your permission, Trueline uses the camera to photograph a drawing or a reference, and the spot on the skin for Try on skin.
@@ -157,6 +157,9 @@ With your permission, Trueline adds the stencils and mock-ups you choose to save
 
 ## Printing and files you share
 When you print, iOS sends the page to the printer you choose. With your permission, Print over Bluetooth uses Bluetooth only to send the stencil from your device straight to your Phomemo M08F; nothing goes to us. When you share a stencil, a mock-up or a PDF to a printer's app, Mail, Messages, AirDrop or Files, you choose where it goes; Trueline only creates the file. An email to support includes the app version, the device model, the iOS version and whether you have Pro, so we can help; you can delete that line before sending.
+
+## Installs from Apple search ads
+After it's installed, Trueline asks Apple, through Apple's AdServices framework, whether the install came from one of Trueline's ads in App Store search. Apple answers with which ad it was, or that it wasn't from an ad. The answer stays on your device and is used only to offer the free week at your first print or export; it isn't sent to us or to anyone else. This uses no advertising identifier and needs no tracking permission.
 
 ## Notifications
 If you allow notifications, Trueline uses them only to remind you 2 days before a Trueline Pro free trial turns into a charge.
