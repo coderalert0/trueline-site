@@ -1,15 +1,15 @@
 # Trueline
 
-> Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer, with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
+> Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer (the Phomemo M08F straight over Bluetooth), with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
 
-Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Checked on December 6, 2026. Source: https://coderalert0.github.io/trueline-site/
+Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Checked on December 10, 2026. Source: https://coderalert0.github.io/trueline-site/
 
 ## Key facts
 
 - Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.
 - Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.
 - Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.
-- Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly, thermal stencil printers (Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008 and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
+- Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
 - Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold. Several stencils can share one sheet, each at its own size, and the size ruler can be turned off to save paper.
 - Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.
 - Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device; Trueline connects to nothing on the internet.
@@ -28,7 +28,11 @@ No. Trueline traces the lines in your picture; it doesn't redraw it or invent de
 
 ### Which printers work?
 
-Any AirPrint printer (an inkjet with stencil ink, or a laser for a thermal copier), and thermal stencil printers through their own app: Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008, VEVOR and others. Trueline sends them an image exactly as wide as their paper, so printing at 100% keeps the size.
+Any AirPrint printer (an inkjet with stencil ink, a laser for a thermal copier, or a Brother PocketJet PJ-773 or PJ-883 on Wi-Fi), the Phomemo M08F straight over Bluetooth, and other thermal stencil printers through their own app: Phomemo M832 and TA81, Brother PocketJets without Wi-Fi, MHT-P8008, VEVOR and others. Trueline sends them an image exactly as wide as their paper, so printing at 100% keeps the size.
+
+### Does it print over Bluetooth?
+
+Yes, to a Phomemo M08F, with no Phomemo app needed. In Print, choose Phomemo M08F under Printer and tap Print over Bluetooth: Trueline finds the printer, tells you when to close the lid and put each sheet in, and prints at the exact size. Printer darkness sets how dark it prints, and the test strip prints over Bluetooth too. Close the Phomemo app first: the printer talks to one app at a time.
 
 ### Will it print at the size I set?
 
@@ -90,7 +94,10 @@ Tap + › Lettering, type the words, pick a font, choose outline or solid letter
 Print at 100% (Actual size) in your printer's app, not Fit to page. Every sheet has a ruler to check. If it's still off, open Print › Check print size › Print a size-check page, measure its square and enter what you measured: every later print is corrected for that printer.
 
 ### How do I print on my thermal printer?
-In Print, choose your printer under Printer, then Share PDF or the image to the printer's own app (Phomemo, Brother iPrint&Scan and others) and print at 100%. If your printer needs a mirrored image, turn on Flip for this printer in Print.
+In Print, choose your printer under Printer. A Phomemo M08F prints straight over Bluetooth: tap Print over Bluetooth. A Brother PocketJet PJ-773 or PJ-883 on Wi-Fi prints with Print (AirPrint). For other thermal printers, Share PDF or the image to the printer's own app (Phomemo, Brother iPrint and others) and print at 100%. If your printer needs a mirrored image, turn on Flip for this printer in Print.
+
+### Print over Bluetooth can't find my M08F, or stops
+Turn the printer on, charge it and keep it close, and close the Phomemo app: the printer talks to one app at a time. Bluetooth must be on and allowed for Trueline (Settings › Trueline). Keep Trueline open while it prints; each sheet takes about a minute. If a sheet stopped part way, turn the printer off and on and tap Print sheet again. Use A4 or US Letter sheets, as set under Paper.
 
 ### The stencil blobs or smears on my thermal printer
 Big solid black areas are hard for thermal printers. Turn on Hollow out solid black, or use Touch up › Hollow on one area, and print a test strip (Print › Print a test strip) to see which line weights, gaps and solid areas your printer and paper hold.
@@ -133,7 +140,7 @@ Every stencil. Making stencils stays free and unlimited, and printing and export
 
 Source page: https://coderalert0.github.io/trueline-site/privacy.html
 
-Effective December 6, 2026.
+Effective December 10, 2026.
 Trueline is a tattoo stencil maker for iPad and iPhone. It's built so your art stays yours: there's no account, no server, no analytics and no advertising, Trueline contains no third-party code, and it connects to nothing on the internet. Nothing about you, your pictures or your stencils is sent to us.
 
 ## Pictures and the camera
@@ -149,7 +156,7 @@ These are stored in Trueline's files on your device and are included in your dev
 With your permission, Trueline adds the stencils and mock-ups you choose to save to your photo library. It doesn't read your library; pictures come in only through the picker, one at a time.
 
 ## Printing and files you share
-When you print, iOS sends the page to the printer you choose. When you share a stencil, a mock-up or a PDF to a printer's app, Mail, Messages, AirDrop or Files, you choose where it goes; Trueline only creates the file. An email to support includes the app version, the device model, the iOS version and whether you have Pro, so we can help; you can delete that line before sending.
+When you print, iOS sends the page to the printer you choose. With your permission, Print over Bluetooth uses Bluetooth only to send the stencil from your device straight to your Phomemo M08F; nothing goes to us. When you share a stencil, a mock-up or a PDF to a printer's app, Mail, Messages, AirDrop or Files, you choose where it goes; Trueline only creates the file. An email to support includes the app version, the device model, the iOS version and whether you have Pro, so we can help; you can delete that line before sending.
 
 ## Notifications
 If you allow notifications, Trueline uses them only to remind you 2 days before a Trueline Pro free trial turns into a charge.

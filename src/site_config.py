@@ -12,7 +12,7 @@ ACCENT = (109, 46, 149)   # #6D2E95, the app's accent purple
 THEME = ("#f7f5f9", "#100b14")   # browser bar colors, light and dark (style.css --bg)
 CARD_BG = (247, 245, 249)
 TERMS = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
-UPDATED = "2026-12-06"
+UPDATED = "2026-12-10"
 UPDATED_LONG = date.fromisoformat(UPDATED).strftime("%B %-d, %Y")
 DEVICES = "For iPad and iPhone, iOS 17 or later"
 TAGLINE = "The tattoo stencil maker for iPad and iPhone."
@@ -24,7 +24,7 @@ HOME_DESCRIPTION = ("Turn a photo, drawing or flash into a clean tattoo stencil 
 SUMMARY = ("Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the "
            "picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up "
            "with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an "
-           "inkjet, a laser for a thermal copier or a thermal stencil printer, with big pieces split across sheets. It also "
+           "inkjet, a laser for a thermal copier or a thermal stencil printer (the Phomemo M08F straight over Bluetooth), with big pieces split across sheets. It also "
            "does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.")
 STATUS = (f"On the App Store: {APP}" if APP else
           "Coming soon to the App Store (not yet available). This site describes the app and its planned prices.")
@@ -38,7 +38,7 @@ GUIDE_NOTE = "Guides summarize public sources."
 CATEGORY = "DesignApplication"
 FEATURE_LIST = ["Four stencil styles: line art, outline, shading zones, hatching", "Dotwork shading", "Background removal on the device",
                 "Touch-up with finger or Apple Pencil", "Real size in inches or centimetres, with size rulers",
-                "Real-size printing with AirPrint and thermal printers' apps", "Big pieces split across sheets with overlap and crosshairs", "Several stencils on one sheet",
+                "Real-size printing with AirPrint, Bluetooth (Phomemo M08F) and thermal printers' apps", "Big pieces split across sheets with overlap and crosshairs", "Several stencils on one sheet",
                 "Print size check and test strip", "PNG, JPEG, PDF and SVG export", "Lettering with your own fonts",
                 "Try on skin, curved round the limb", "Colour and grey guide", "Unlimited prints and exports (Pro)"]
 OFFERS = [("Trueline (free, unlimited stencils, 3 prints or exports a week)", "0"), ("Trueline Pro, monthly", "7.99"),
@@ -47,7 +47,7 @@ FACTS = [
     "Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.",
     "Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.",
     "Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.",
-    "Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly, thermal stencil printers (Phomemo M08F and TA81, Brother PocketJet and S8, MHT-P8008 and others) get an image exactly as wide as their paper through their own app, and files carry their real size.",
+    "Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.",
     "Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold. Several stencils can share one sheet, each at its own size, and the size ruler can be turned off to save paper.",
     "Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.",
     "Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device; Trueline connects to nothing on the internet.",
