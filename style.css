@@ -138,3 +138,28 @@ footer nav { display:flex; flex-direction:column; gap:8px; } footer nav a { colo
   .steps li { padding-left:58px; } .steps li::before { left:14px; }
   footer .in { grid-template-columns:1fr; }
 }
+
+/* The free photo to stencil page (stencil-from-photo.html, stencil-demo.js). */
+.tool { max-width:980px; }
+.visually-hidden { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.demo { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px; margin:22px 0; }
+.drop { border:2px dashed var(--line); border-radius:18px; padding:22px; text-align:center; }
+.drop .actions { justify-content:center; }
+.drop.over { border-color:var(--accent); background:var(--answer-bg); }
+.drop label.btn { cursor:pointer; }
+button.btn { font:inherit; font-weight:700; cursor:pointer; border:1px solid var(--line); }
+#demo-file:focus-visible + p, .drop:focus-within { outline:3px solid var(--accent); outline-offset:3px; }
+.demo-controls { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; margin:16px 0 8px; }
+.demo-controls fieldset { border:0; margin:0; padding:0; display:flex; gap:16px; flex-wrap:wrap; align-items:center; }
+.demo-controls legend { float:left; font-weight:700; margin-right:12px; }
+.demo-controls input[type=range] { width:200px; vertical-align:middle; accent-color:var(--accent); }
+.demo-detail { font-weight:700; }
+.demo-pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:12px 0; }
+.demo-pair figure { margin:0; }
+.demo-pair canvas { display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--line); background:#fff; }
+.demo-pair figcaption { color:var(--muted); font-size:14px; margin-top:6px; text-align:center; }
+@media (max-width: 640px) { .demo-pair { grid-template-columns:1fr; } }
+.tool .compare { table-layout:fixed; }
+.tool .compare th, .tool .compare td { text-align:left; vertical-align:top; }
+.tool .compare th:first-child, .tool .compare td:first-child { width:20%; font-weight:700; }
+.tool .compare td:not(:first-child), .tool .compare th:not(:first-child) { width:40%; text-align:left; }

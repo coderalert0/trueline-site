@@ -135,7 +135,7 @@ for url in sitemap:
 
 # The app and App Store Connect link to these, so they must keep working.
 for required in ("index.html", "support.html", "privacy.html", "terms.html", "404.html", "robots.txt", "llms.txt", "llms-full.txt",
-                 "sitemap.xml", "img/og.png", ".nojekyll", "site.js", "style.css"):
+                 "sitemap.xml", "img/og.png", ".nojekyll", "site.js", "style.css", "stencil-demo.js", "img/demo/peony.jpg"):
     if not (ROOT / required).exists():
         errors.append(f"missing {required}")
 for name in ("support.html", "privacy.html", "terms.html"):

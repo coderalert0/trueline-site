@@ -2,10 +2,12 @@
 
 > Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer (the Phomemo M08F straight over Bluetooth), with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
 
-Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Facts on this site were checked on December 10, 2026. When citing a guide, link its page.
+Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Facts on this site were checked on December 18, 2026. When citing a guide, link its page.
 
 ## Key facts
 
+- New installs open on a photo traced into a stencil on the device in seconds, then make a stencil from the artist's own photo; Pro is only offered later, at a print or export. Any stencil can be shared as a before & after card (the photo and its stencil, with a small Made with Trueline mark); prints and real-size exports never carry a mark.
+- Free photo to stencil converter on this site: it traces a picture in the browser (nothing uploaded) into a simple outline or line-art preview, up to 900 pixels, without real size; the app does the full-quality stencil.
 - Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.
 - Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.
 - Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.
@@ -16,11 +18,18 @@ Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer
 - Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian, Polish and Dutch. On the App Store: https://apps.apple.com/us/app/id6844987205
 - Support: email, answered by a person.
 
+## Guides
+
+- [How to make a tattoo stencil from a photo](https://coderalert0.github.io/trueline-site/how-to-make-a-tattoo-stencil-from-a-photo.md): Step by step, turn a reference photo into a clean tattoo stencil on an iPhone or iPad: pick a style, clean it up, set its real size and print it.
+- [How to print a tattoo stencil at the right size](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-at-the-right-size.md): Why stencils print too small or too big, and how to print a tattoo stencil at exactly the size you set from an iPhone or iPad, on any printer.
+- [Printing tattoo stencils on a Phomemo M08F from an iPhone or iPad](https://coderalert0.github.io/trueline-site/phomemo-m08f-tattoo-stencils.md): How to print a tattoo stencil at its real size on a Phomemo M08F over Bluetooth from an iPhone or iPad, with darkness, paper and troubleshooting.
+- [Using a thermal stencil printer with an iPhone or iPad](https://coderalert0.github.io/trueline-site/thermal-stencil-printer-iphone.md): How to print tattoo stencils at real size from an iPhone or iPad on Phomemo M832 and TA81, Brother PocketJet, MHT-P8008 and VEVOR thermal printers.
 
 ## App
 
 - [App Store listing](https://apps.apple.com/us/app/id6844987205): Tattoo Stencil Maker: Trueline, For iPad and iPhone, iOS 17 or later
 - [Home page](https://coderalert0.github.io/trueline-site/): What Trueline does, printing at real size, free and Pro, questions
+- [Free photo to stencil converter](https://coderalert0.github.io/trueline-site/stencil-from-photo.html): Traces a picture into stencil lines in the browser, nothing uploaded
 - [Support](https://coderalert0.github.io/trueline-site/support.html): Styles, size, printers, lettering, a new iPad, billing
 - [Privacy Policy](https://coderalert0.github.io/trueline-site/privacy.html): No account, no server, no analytics; pictures and stencils stay on the device
 - [Terms of Use](https://coderalert0.github.io/trueline-site/terms.html): What's free, Pro subscriptions and trials, your artwork; on top of Apple's standard license agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)

@@ -11,10 +11,21 @@ python3 -m venv .venv && .venv/bin/pip install markdown pillow
 .venv/bin/python src/build.py          # writes the pages, sitemap, llms.txt, icons and img/og.png into the root
 python3 src/check.py                   # pages, internal links and anchors, titles, descriptions, JSON-LD, sitemap
 python3 src/check.py --external        # also every outside link
+node src/tests/demo_test.js            # the free photo-to-stencil page's tracer
 ```
 
+## Free tool and guides (Dec 18 2026)
+
+- `stencil-from-photo.html` (source `src/pages/stencil-from-photo.body.html`, listed in `TOOLS` in `src/site_config.py`):
+  a free photo-to-stencil preview that runs only in the browser (`stencil-demo.js`, hand-written: Canny-style edges or a
+  local threshold, at most 900 px, no real size). Nothing is uploaded. It is meant to be useful but plainly simpler than
+  the app, and hands off to the App Store. `?sample` opens it with the sample peony (the app's own practice photo,
+  `src/art/demo/peony.jpg`) already traced.
+- Guides: `src/pages/guides/*.md` (front matter: title, description, h1, nav, answer, related; a `## Frequently asked
+  questions` and a `## Sources` section). Every outside link is checked by `src/check.py --external`.
+
 The build needs macOS (it sizes the icon with `sips` and draws the social card with Helvetica Neue). Edit only `src/`,
-`style.css` and `site.js`; every `.html`, `sitemap.xml`, `robots.txt`, `llms*.txt`, `icon.png`, `favicon-32.png`,
+`style.css`, `site.js` and `stencil-demo.js`; every `.html`, `sitemap.xml`, `robots.txt`, `llms*.txt`, `icon.png`, `favicon-32.png`,
 `img/icon-512.png`, `img/og.png` and `img/shots/` in the root is generated.
 
 Everything about the app (names, prices, facts, privacy facts, wording) is in `src/site_config.py`; the generator

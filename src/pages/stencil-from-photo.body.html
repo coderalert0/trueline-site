@@ -1,0 +1,69 @@
+<div class="guide tool">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">/</span> <span>Photo to stencil</span></nav>
+<h1>Free photo to stencil converter</h1>
+<p class="lead">Turn a photo or a drawing into stencil lines right here in your browser. Nothing is uploaded: the picture is traced on this page, on your own device.</p>
+
+<section id="demo" class="demo" data-sample="img/demo/peony.jpg" aria-label="Photo to stencil">
+  <div id="demo-drop" class="drop">
+    <div class="actions">
+      <label class="btn btn-primary" for="demo-file">Choose a picture</label>
+      <button id="demo-sample" type="button" class="btn btn-ghost">Try the sample peony</button>
+    </div>
+    <input id="demo-file" class="visually-hidden" type="file" accept="image/*">
+    <p class="muted">Or drop a picture here. A sharp, evenly lit photo or a scan of a drawing traces best.</p>
+  </div>
+  <p id="demo-status" class="muted" role="status" aria-live="polite"></p>
+  <div id="demo-result" hidden>
+    <div class="demo-controls">
+      <fieldset>
+        <legend>Picture</legend>
+        <label><input type="radio" name="demo-mode" value="photo" checked> Photo (outline)</label>
+        <label><input type="radio" name="demo-mode" value="drawing"> Drawing (line art)</label>
+      </fieldset>
+      <label class="demo-detail" for="demo-detail">Detail <input id="demo-detail" type="range" min="0" max="100" value="50"></label>
+    </div>
+    <div class="demo-pair">
+      <figure><canvas id="demo-before" role="img" aria-label="Your picture"></canvas><figcaption>Your picture</figcaption></figure>
+      <figure><canvas id="demo-after" role="img" aria-label="The stencil lines traced from your picture"></canvas><figcaption>Stencil preview</figcaption></figure>
+    </div>
+    <div class="actions"><a id="demo-save" class="btn btn-ghost" href="#demo" download>Download this preview (PNG)</a></div>
+  </div>
+</section>
+
+<aside class="app-cta">
+  <div><h2>The stencil you print</h2><p>This page is a quick preview. The Trueline app traces the same picture at full resolution in four styles, cleans it up, and prints it at the exact size you type, straight to a Phomemo M08F over Bluetooth or any AirPrint printer.</p></div>
+  {GET}
+</aside>
+
+<h2 id="compare">This page and the app</h2>
+<div class="table-wrap">
+  <table class="compare">
+    <thead><tr><th scope="col"></th><th scope="col">This free page</th><th scope="col">Trueline app</th></tr></thead>
+    <tbody>
+      <tr><td>Styles</td><td>Outline (photos) or line art (drawings)</td><td>Line art, Outline, Shading zones, Hatching and dotwork</td></tr>
+      <tr><td>Resolution</td><td>Up to 900 pixels on the long side</td><td>The full picture</td></tr>
+      <tr><td>Clean-up</td><td>None</td><td>Speck clean-up, smoothing, flatten fur and texture, line weight in millimetres</td></tr>
+      <tr><td>Background</td><td>Kept</td><td>Removed on the device with one switch</td></tr>
+      <tr><td>Touch-up</td><td>None</td><td>Erase, draw and hollow out with your finger or Apple Pencil</td></tr>
+      <tr><td>Size</td><td>No real size</td><td>Typed in inches or centimetres, with rulers</td></tr>
+      <tr><td>Printing</td><td>Download a PNG preview</td><td>Real-size printing with AirPrint, the Phomemo M08F over Bluetooth and other thermal printers' apps; big pieces tiled across sheets</td></tr>
+      <tr><td>Privacy</td><td>Traced in your browser, nothing uploaded</td><td>Traced on your iPhone or iPad, nothing uploaded, works offline</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="how">How it works</h2>
+<ol class="steps">
+  <li><strong>Choose a picture.</strong> The picture is read by this page and scaled to 900 pixels on its long side. It isn't sent anywhere.</li>
+  <li><strong>Photo or drawing.</strong> Photo finds the edges between light and dark areas (the outline of the subject and its main shapes). Drawing keeps the dark strokes of a sketch or flash, even in uneven light.</li>
+  <li><strong>Set the detail.</strong> More detail keeps fainter edges and finer strokes; less keeps only the strongest lines.</li>
+  <li><strong>Keep it or take it further.</strong> Download the preview, or open the same picture in Trueline to clean it up, size it and print it.</li>
+</ol>
+
+<h2 id="faq">Questions</h2>
+<details><summary>Is my picture uploaded?</summary><p>No. The tracing runs in JavaScript on this page, in your browser. The picture never leaves your device, and nothing is saved after you close the page.</p></details>
+<details><summary>Can I print the preview as a stencil?</summary><p>You can, but it has no real size and is at most 900 pixels across, so print it as a guide rather than at an exact size. The Trueline app prints at the width you type and corrects for your printer.</p></details>
+<details><summary>Why does the app give cleaner lines?</summary><p>The app works on the full picture and cleans up as it traces: it removes specks, flattens fur and texture so the lines follow the shapes, smooths lines, keeps eyes, nose and lips on portraits, and can lift the background first. This page does one simple pass.</p></details>
+<details><summary>Does it work on an iPhone?</summary><p>Yes. In Safari, tap Choose a picture and pick a photo from your library. For stencils you print, the Trueline app does the full job on the iPhone or iPad.</p></details>
+<details><summary>Does it work on drawings and flash?</summary><p>Yes: choose Drawing (line art). It keeps the dark strokes of a sketch or flash sheet and drops the paper. In the app, Line art keeps a drawing exactly as drawn and can straighten a sheet photographed at an angle.</p></details>
+</div>

@@ -281,15 +281,36 @@ guides = [parse(p) for p in sorted((PAGES / "guides").glob("*.md"))]
 order = GUIDE_ORDER
 guides.sort(key=lambda g: order.index(g["slug"]) if g["slug"] in order else len(order))
 by_slug = {g["slug"]: g for g in guides}
-FOOTER_GUIDES = "".join(f'<a href="{g["slug"]}.html">{html.escape(g["nav"])}</a>' for g in guides)
+FOOTER_GUIDES = ("".join(f'<a href="{slug}.html">{html.escape(t[2])}</a>' for slug, t in TOOLS.items())
+                 + "".join(f'<a href="{g["slug"]}.html">{html.escape(g["nav"])}</a>' for g in guides))
 
 for g in guides:
     (ROOT / f'{g["slug"]}.html').write_text(guide_page(g, by_slug))
     (ROOT / f'{g["slug"]}.md').write_text(guide_markdown(g))
 
+# ---------- Free tools (they run in the browser; nothing is uploaded) ----------
+
+demo_art = ART / "demo"
+if demo_art.exists():
+    (ROOT / "img" / "demo").mkdir(parents=True, exist_ok=True)
+    for f in demo_art.glob("*.jpg"):
+        (ROOT / "img" / "demo" / f.name).write_bytes(f.read_bytes())
+
+for slug, (title, description, nav, h1) in TOOLS.items():
+    body = (PAGES / f"{slug}.body.html").read_text().replace("{GET}", get_button()) + '\n<script src="stencil-demo.js" defer></script>'
+    url = f"{BASE}{slug}.html"
+    tool_ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": h1, "url": url, "description": description,
+               "applicationCategory": "DesignApplication", "operatingSystem": "Any (runs in a web browser)", "isAccessibleForFree": True,
+               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": PUBLISHER, "inLanguage": "en-US",
+               "image": BASE + "img/demo/peony.jpg"}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE}, {"@type": "ListItem", "position": 2, "name": nav, "item": url}]}
+    (ROOT / f"{slug}.html").write_text(page(slug, title, description, body, schema=[tool_ld, crumbs, faq_schema(body)[1]], kind="website", current=slug))
+
 # ---------- Home ----------
 
-cards = "".join(f'<li><a href="{g["slug"]}.html"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides)
+cards = ("".join(f'<li><a href="{slug}.html"><strong>{html.escape(t[3])} (free)</strong><span>{html.escape(t[1])}</span></a></li>' for slug, t in TOOLS.items())
+         + "".join(f'<li><a href="{g["slug"]}.html"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides))
 if SHOTS:
     figures = "".join(f'<figure><img src="{s["src"]}" alt="{html.escape(s["alt"])}" loading="lazy" width="{s["w"]}" height="{s["h"]}">'
                       f'<figcaption><strong>{html.escape(s["title"])}</strong>{html.escape(s["caption"])}</figcaption></figure>' for s in SHOTS)
@@ -333,7 +354,7 @@ missing = NOT_FOUND
 
 # ---------- Sitemap, robots, llms ----------
 
-urls = ([(BASE, "1.0")] + [(f'{BASE}{g["slug"]}.html', "0.8") for g in guides]
+urls = ([(BASE, "1.0")] + [(f"{BASE}{slug}.html", "0.9") for slug in TOOLS] + [(f'{BASE}{g["slug"]}.html', "0.8") for g in guides]
         + [(f"{BASE}support.html", "0.6"), (f"{BASE}privacy.html", "0.3"), (f"{BASE}terms.html", "0.3")])
 entries = "".join(f"  <url><loc>{u}</loc><lastmod>{UPDATED}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
 (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}</urlset>\n')
@@ -379,6 +400,8 @@ def doc_markdown(body):
 
 qa = "\n\n".join(f"### {plain(q)}\n\n{plain(a)}" for q, a in faqs)
 full = [f"# {NAME}\n\n> {SUMMARY}\n\n{DISCLAIMER} Checked on {UPDATED_LONG}. Source: {BASE}\n\n## Key facts\n\n{facts}\n\n## Questions and answers\n\n{qa}"]
+full += [f"# {t[3]}\n\nSource page: {BASE}{slug}.html\n\n> {t[1]}\n\n{plain(re.sub(r'<script.*?</script>', '', (PAGES / f'{slug}.body.html').read_text(), flags=re.S).replace('{GET}', ''))}\n"
+         for slug, t in TOOLS.items()]
 full += [guide_markdown(g) for g in guides]
 full.append(f"# {NAME} support\n\nSource page: {BASE}support.html\n\n{doc_markdown(bodies['support'])}\n")
 full.append(f"# {NAME} privacy policy\n\nSource page: {BASE}privacy.html\n\n{doc_markdown(bodies['privacy'])}\n")

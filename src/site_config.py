@@ -12,7 +12,7 @@ ACCENT = (109, 46, 149)   # #6D2E95, the app's accent purple
 THEME = ("#f7f5f9", "#100b14")   # browser bar colors, light and dark (style.css --bg)
 CARD_BG = (247, 245, 249)
 TERMS = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
-UPDATED = "2026-12-10"
+UPDATED = "2026-12-18"
 UPDATED_LONG = date.fromisoformat(UPDATED).strftime("%B %-d, %Y")
 DEVICES = "For iPad and iPhone, iOS 17 or later"
 TAGLINE = "The tattoo stencil maker for iPad and iPhone."
@@ -33,7 +33,15 @@ OG_ALT = "Trueline, the tattoo stencil maker for iPad and iPhone: your design, t
 CARD_LINES = ("Your design, traced,", "at its real size.")
 CARD_SUB = ("Tattoo stencil maker for iPad and iPhone.", "Unlimited stencils free. No credits.")
 CTA = ("Stencils from your own art", "Traced, not redrawn, touched up with Apple Pencil and printed at its real size. Unlimited stencils free, no account.")
-GUIDE_ORDER = []
+GUIDE_ORDER = ["how-to-make-a-tattoo-stencil-from-a-photo", "print-a-tattoo-stencil-at-the-right-size", "phomemo-m08f-tattoo-stencils",
+               "thermal-stencil-printer-iphone"]
+# Free tools: src/pages/<slug>.body.html, a page each, in the sitemap and llms.txt, linked from the home page and the footer.
+# They run in the browser only (stencil-demo.js): nothing is uploaded.
+TOOLS = {
+    "stencil-from-photo": ("Free Photo to Stencil Converter, No Upload · Trueline",
+                           "Turn a photo or drawing into tattoo stencil lines in your browser, free and with nothing uploaded. Then print it at real size with Trueline.",
+                           "Photo to stencil", "Free photo to stencil converter"),
+}
 GUIDE_NOTE = "Guides summarize public sources."
 CATEGORY = "DesignApplication"
 FEATURE_LIST = ["Four stencil styles: line art, outline, shading zones, hatching", "Dotwork shading", "Background removal on the device",
@@ -44,6 +52,8 @@ FEATURE_LIST = ["Four stencil styles: line art, outline, shading zones, hatching
 OFFERS = [("Trueline (free, unlimited stencils, 3 prints or exports a week)", "0"), ("Trueline Pro, monthly", "7.99"),
           ("Trueline Pro, yearly", "49.99")]
 FACTS = [
+    "New installs open on a photo traced into a stencil on the device in seconds, then make a stencil from the artist's own photo; Pro is only offered later, at a print or export. Any stencil can be shared as a before & after card (the photo and its stencil, with a small Made with Trueline mark); prints and real-size exports never carry a mark.",
+    "Free photo to stencil converter on this site: it traces a picture in the browser (nothing uploaded) into a simple outline or line-art preview, up to 900 pixels, without real size; the app does the full-quality stencil.",
     "Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.",
     "Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.",
     "Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.",
@@ -62,6 +72,7 @@ DOCS = {
 NOT_FOUND = ('<div class="doc"><h1>Page not found</h1><p>That page has moved or never existed.</p><p><a href="/trueline-site/">Go to '
              'Trueline\'s home page</a> or <a href="/trueline-site/support.html">get support</a>.</p></div>')
 LLMS_APP = f"""- [Home page]({BASE}): What Trueline does, printing at real size, free and Pro, questions
+- [Free photo to stencil converter]({BASE}stencil-from-photo.html): Traces a picture into stencil lines in the browser, nothing uploaded
 - [Support]({BASE}support.html): Styles, size, printers, lettering, a new iPad, billing
 - [Privacy Policy]({BASE}privacy.html): No account, no server, no analytics; pictures and stencils stay on the device
 - [Terms of Use]({BASE}terms.html): What's free, Pro subscriptions and trials, your artwork; on top of Apple's standard license agreement ({TERMS})"""
