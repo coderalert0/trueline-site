@@ -474,7 +474,7 @@ Every stencil. Making stencils stays free and unlimited, and printing and export
 
 Source page: https://coderalert0.github.io/trueline-site/privacy.html
 
-Effective December 18, 2026.
+Effective December 28, 2026.
 Trueline is a tattoo stencil maker for iPad and iPhone. It's built so your art stays yours: there's no account, no server, no analytics and no advertising, and Trueline contains no third-party code. Its only internet request is to Apple, asking whether it was installed from an Apple search ad (below). Nothing about you, your pictures or your stencils is sent to us.
 
 ## Pictures and the camera
@@ -493,7 +493,7 @@ With your permission, Trueline adds the stencils and mock-ups you choose to save
 When you print, iOS sends the page to the printer you choose. With your permission, Print over Bluetooth uses Bluetooth only to send the stencil from your device straight to your Phomemo M08F; nothing goes to us. When you share a stencil, a mock-up, a before & after card or a PDF to a printer's app, Mail, Messages, AirDrop, Files or a social app, you choose where it goes; Trueline only creates the file. Mock-ups and before & after cards carry a small "Made with Trueline" mark; prints and stencil files don't. An email to support includes the app version, the device model, the iOS version and whether you have Pro, so we can help; you can delete that line before sending.
 
 ## Installs from Apple search ads
-After it's installed, Trueline asks Apple, through Apple's AdServices framework, whether the install came from one of Trueline's ads in App Store search. Apple answers with which ad it was, or that it wasn't from an ad. The answer stays on your device and is used only to offer the free week at your first print or export; it isn't sent to us or to anyone else. This uses no advertising identifier and needs no tracking permission.
+After it's installed, Trueline asks Apple, through Apple's AdServices framework, whether the install came from one of Trueline's ads in App Store search. Apple answers with which ad it was, or that it wasn't from an ad. The answer stays on your device; it isn't sent to us or to anyone else. Up to version 1.2 it also decided whether the free week was offered at your first print or export; from version 1.2.1 that offer doesn't depend on it. This uses no advertising identifier and needs no tracking permission.
 
 ## The free photo to stencil page on this website
 The photo to stencil page traces the picture you choose with JavaScript in your browser. The picture isn't uploaded, sent to us or stored, and is gone when you close the page. This website uses no cookies, analytics or advertising; it's hosted on GitHub Pages, which, like any web host, receives the usual request details (such as your IP address) when your browser loads a page.
