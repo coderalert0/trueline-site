@@ -8,6 +8,14 @@ related: thermal-stencil-printer-iphone, phomemo-m08f-tattoo-stencils, how-to-ma
 ---
 A stencil that comes out 10% small is a tattoo that comes out 10% small. Most sizing mistakes happen between the app and the paper: a print dialog set to Fit to page, a printer app that scales images to its paper, or a printer whose feed runs slightly long or short.
 
+## Why a stencil prints too small
+
+**Fit to page** is the usual reason. Say your printer keeps a quarter inch free on every side. Fit to page then squeezes the 8.5 in page into 8 in, which is 94%, and a 7 in stencil comes out at 6.6 in.
+
+![The 4 in scale from the bottom of a Trueline sheet above a ruler, twice: with Fit to page it ends at 3 3/4 in, at 100 percent it ends at 4 in](img/guides/fit-to-page-or-100-percent.jpg "The 4 in scale from the bottom of a Trueline sheet against a ruler, drawn to scale. Top: Fit to page. Bottom: 100%.")
+
+**The printer itself** is the second reason. Even at 100%, home inkjets can run 0.5 to 1% off along the paper feed. That's up to about 1/16 in on a 7 in stencil, and step 3 corrects it.
+
 ## 1. Decide the size on skin
 
 In Trueline, type the stencil's width in inches or centimeters and tap **Apply size** (or tap a preset); the height follows the design. Rulers along the stencil show the real size as you zoom. **Make it taller** stretches a design a little for a limb, and **Largest on one sheet** sets the biggest size that prints whole on your paper.
@@ -20,7 +28,7 @@ In Trueline, type the stencil's width in inches or centimeters and tap **Apply s
 
 ## 3. Check it once with the ruler
 
-Every sheet carries a ruler. Measure it. If it's off, open **Print › Check print size**, print the size-check page, measure its square and enter what you measured. Trueline corrects every later print for that printer. (Turn the ruler off afterwards to save that strip of paper if you like.)
+Every sheet carries a ruler. Measure it. If it's off, open **Print › Check print size**, print the size-check page, measure its square and enter what you measured. Trueline corrects every later print for that printer. If the 4 in square measures less than about 3 7/8 in, look for a Fit to page setting first: a printer's own drift is usually smaller than that. (Turn the ruler off afterwards to save that strip of paper if you like.)
 
 ## 4. Big pieces: tile, don't shrink
 
@@ -47,4 +55,5 @@ The size of the tattoo on the skin. Measure the placement on the client, type th
 ## Sources
 
 - [About AirPrint (Apple Support)](https://support.apple.com/en-us/102895)
-- [Thermal printing (Wikipedia)](https://en.wikipedia.org/wiki/Thermal_printing)
+- [How to print a drawing or image at an exact scale (Flavio Copes)](https://flaviocopes.com/apps/tutorials/print-drawing-or-image-to-exact-scale/)
+- [Why don't PDFs print at the same size as the original? (Ask Leo!)](https://askleo.com/15870)
