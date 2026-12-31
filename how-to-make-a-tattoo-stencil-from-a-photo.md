@@ -3,11 +3,13 @@
 > Open the photo in Trueline and it traces it straight away as an Outline. Raise or lower Detail until the lines are the ones you'd tattoo, turn on Remove background for a busy photo and Flatten fur and texture for animals or hair, erase what's left with Touch up, type the width on skin and print. You can try the same idea free in your browser first, with the photo to stencil page.
 
 Source page: https://coderalert0.github.io/trueline-site/how-to-make-a-tattoo-stencil-from-a-photo.html
-Checked against its sources on December 18, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
 
 A stencil is the line drawing you transfer to the skin before tattooing. From a photo, the job is to keep the lines that define the design (the outline, the main shapes, the features) and drop the noise (grain, background, every hair). Trueline traces the photo you give it rather than redrawing it, so the stencil follows your reference.
 
-Want to see what a photo gives before installing anything? The free [photo to stencil page](https://coderalert0.github.io/trueline-site/stencil-from-photo.md) traces a picture in your browser, without uploading it.
+![A red rose in front of ivy and a wooden fence on the left, and only the rose as a line stencil on the right](https://coderalert0.github.io/trueline-site/img/guides/photo-to-stencil.jpg "A rose in front of ivy, traced as Outline with Remove background on and Detail a little lower.")
+
+Want to see what a photo gives before installing anything? The free [photo to stencil page](https://coderalert0.github.io/trueline-site/stencil-from-photo.html) traces a picture in your browser, without uploading it.
 
 ## 1. Start from a good photo
 
@@ -33,7 +35,7 @@ Hold the compare button to flip between the photo and the stencil, or tap it to 
 
 ## 4. Set the size on skin
 
-Type the width in inches or centimetres; the height follows the design. Rulers along the stencil show its real size, and the line width on skin is shown in millimetres, to judge against your needles.
+Type the width in inches or centimeters and tap **Apply size**; the height follows the design. Rulers along the stencil show its real size, and the line width on skin is shown in millimeters, to judge against your needles.
 
 ## 5. Print it, or show it
 

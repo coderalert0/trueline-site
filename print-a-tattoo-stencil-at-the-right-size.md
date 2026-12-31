@@ -9,7 +9,7 @@ A stencil that comes out 10% small is a tattoo that comes out 10% small. Most si
 
 ## 1. Decide the size on skin
 
-In Trueline, type the stencil's width in inches or centimetres (or tap a preset); the height follows the design. Rulers along the stencil show the real size as you zoom. **Make it taller** stretches a design a little for a limb, and **Largest on one sheet** sets the biggest size that prints whole on your paper.
+In Trueline, type the stencil's width in inches or centimeters and tap **Apply size** (or tap a preset); the height follows the design. Rulers along the stencil show the real size as you zoom. **Make it taller** stretches a design a little for a limb, and **Largest on one sheet** sets the biggest size that prints whole on your paper.
 
 ## 2. Print at 100%
 
@@ -23,11 +23,11 @@ Every sheet carries a ruler. Measure it. If it's off, open **Print › Check pri
 
 ## 4. Big pieces: tile, don't shrink
 
-A back piece or sleeve panel bigger than the paper is split across sheets with overlap and crosshairs, labelled A1, A2 and so on. Line up the crosshairs and tape the sheets together; any one sheet can be printed again. Roll printers get one long strip.
+A back piece or sleeve panel bigger than the paper is split across sheets with overlap and crosshairs, labeled A1, A2 and so on. Line up the crosshairs and tape the sheets together; any one sheet can be printed again. Roll printers get one long strip.
 
 ## 5. Let the client choose
 
-**Size options** prints the same design at several sizes on one sheet, each labelled with its width, to hold up against the skin before you commit.
+**Size options** prints the same design at several sizes on one sheet, each labeled with its width, to hold up against the skin before you commit.
 
 ## Frequently asked questions
 

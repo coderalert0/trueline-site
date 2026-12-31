@@ -39,7 +39,7 @@ If your printer needs a mirrored image, turn on **Flip for this printer** in Pri
 
 ## Thermal-safe stencils
 
-Thermal heads struggle with big solid black areas: they blob, smear or wrinkle the paper. Trueline warns you when a stencil has them, and **Hollow out solid black** keeps only their outline. A **test strip** (Print › Print a test strip) shows which line weights and gaps your printer and paper hold, and the editor shows the line width on skin in millimetres at the size you set.
+Thermal heads struggle with big solid black areas: they blob, smear or wrinkle the paper. Trueline warns you when a stencil has them, and **Hollow out solid black** keeps only their outline. A **test strip** (Print › Print a test strip) shows which line weights and gaps your printer and paper hold, and the editor shows the line width on skin in millimeters at the size you set.
 
 ## Frequently asked questions
 

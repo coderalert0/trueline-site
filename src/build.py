@@ -5,14 +5,14 @@
     .venv/bin/python src/build.py && python3 src/check.py
 
 Pages: the home page (src/pages/home.html), support, privacy and terms (src/pages/*.body.html) and the guides
-(src/pages/guides/*.md, each with a Markdown copy next to its page). Also written: 404.html, sitemap.xml, robots.txt,
+(src/pages/guides/*.md, each with a Markdown copy next to its page; pictures in src/art/guides/). Also written: 404.html, sitemap.xml, robots.txt,
 llms.txt and llms-full.txt for AI tools, the icons and the social card img/og.png.
 
 Images (README.md says where each goes): the app icon is src/art/icon-1024.png (made with ChatGPT; sips makes the
 smaller sizes, so the build needs macOS). App screenshots go in src/art/shots/ with a shots.json that gives each one's
 caption and alt text; with no shots.json the home page has no gallery and still reads complete. Set APP_ID once the
 App Store record exists: until then the pages say "Coming soon to the App Store" instead of linking to it.
-Change UPDATED when a page's facts are rechecked.
+Change UPDATED when the site's facts are rechecked; a guide can carry its own date with an "updated:" line.
 """
 import html
 import json
@@ -36,6 +36,8 @@ def parse(path):
     meta["slug"] = path.stem
     meta["related"] = [s.strip() for s in meta.get("related", "").split(",") if s.strip()]
     meta["body"] = body.strip()
+    meta["updated"] = meta.get("updated", UPDATED)
+    meta["pictures"] = re.findall(r"!\[.+?\]\((img/guides/[^ )]+)", body)
     faq_block = re.search(r"## Frequently asked questions\n(.*?)(?=\n## |\Z)", body, re.S)
     meta["faqs"] = re.findall(r"### (.+?)\n\n(.+?)(?=\n\n###|\Z)", faq_block.group(1).strip(), re.S) if faq_block else []
     source_block = re.search(r"## Sources\n(.*)", body, re.S)
@@ -43,15 +45,29 @@ def parse(path):
     return meta
 
 
+def long_date(iso):
+    return date.fromisoformat(iso).strftime("%B %-d, %Y")
+
+
+def figure(match):
+    """A picture alone in its paragraph, ![alt](img/guides/x.jpg "caption"), becomes a figure with its size and caption."""
+    alt, src, caption = match.groups()
+    with Image.open(ROOT / src) as im:
+        w, h = im.size
+    return (f'<figure class="pic"><img src="{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy">'
+            f'<figcaption>{caption}</figcaption></figure>')
+
+
 def render(text):
     md = markdown.Markdown(extensions=["tables", "sane_lists", "toc"], extension_configs={"toc": {"toc_depth": "2"}})
     out = md.convert(text).replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    out = re.sub(r'<p><img alt="([^"]+)" src="([^"]+)" title="([^"]+)" /></p>', figure, out)
     return out, [(t["id"], t["name"]) for t in md.toc_tokens]
 
 
 def plain(text):
     text = re.sub(r"\[(.+?)\]\(.+?\)", r"\1", text)
-    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"<[^>]+>|\*\*", "", text)
     return html.unescape(text).strip()
 
 
@@ -139,7 +155,7 @@ social_card()
 # ---------- Page shell ----------
 
 if APP:
-    GET = f'<a class="badge" href="{APP}"><img src="{{root}}img/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>'
+    GET = f'<a class="badge" href="{html.escape(STORE)}"><img src="{{root}}img/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>'
 else:
     GET = f'<span class="soon">Coming soon to the App Store<small>{DEVICES}</small></span>'
 
@@ -160,8 +176,8 @@ def page(slug, title, description, body, *, schema=(), kind="article", current="
              f'\n<link rel="apple-touch-icon" href="{root}icon.png">') if HAS_ICON else ""
     brand_img = lambda size: f'<img src="{root}icon.png" alt="" width="{size}" height="{size}">' if HAS_ICON else ""
     itunes = f'\n<meta name="apple-itunes-app" content="app-id={APP_ID}">' if APP_ID else ""
-    cta = (f'<a class="nav-cta" href="{APP}">Get the app</a>' if APP else f'<a class="nav-cta" href="{home}#get">Coming soon</a>')
-    store_link = f'<a href="{APP}">App Store</a>' if APP else ""
+    cta = (f'<a class="nav-cta" href="{e(STORE)}">Get the app</a>' if APP else f'<a class="nav-cta" href="{home}#get">Coming soon</a>')
+    store_link = f'<a href="{e(STORE)}">App Store</a>' if APP else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -232,7 +248,7 @@ def guide_page(g, by_slug):
 <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">/</span> <a href="./#guides">Guides</a> <span aria-hidden="true">/</span> <span>{e(g["nav"])}</span></nav>
 <article>
 <h1>{e(g["h1"])}</h1>
-<p class="updated">Checked against its sources on <time datetime="{UPDATED}">{UPDATED_LONG}</time></p>
+<p class="updated">Checked against its sources on <time datetime="{g["updated"]}">{long_date(g["updated"])}</time></p>
 <div class="answer"><h2>Short answer</h2><p>{e(g["answer"])}</p></div>
 <nav class="toc" aria-label="On this page"><p class="foot-title">On this page</p><ul>{toc}</ul></nav>
 {content}
@@ -240,13 +256,14 @@ def guide_page(g, by_slug):
   <div><h2>{CTA[0]}</h2><p>{CTA[1]}</p></div>
   {get_button()}
 </aside>
-<section class="sources"><h2>Sources</h2><ul>{sources}</ul><p class="muted">{GUIDE_NOTE}</p></section>
+<section class="sources"><h2>Sources</h2><ul>{sources}</ul><p class="muted">{GUIDE_NOTE}{" " + PICTURE_NOTE if g["pictures"] else ""}</p></section>
 <section class="related"><h2>Related guides</h2><ul>{related}</ul></section>
 </article>
 </div>"""
     crumbs = [("Home", BASE), ("Guides", BASE + "#guides"), (g["nav"], url)]
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["description"],
-               "datePublished": UPDATED, "dateModified": UPDATED, "mainEntityOfPage": url, "image": BASE + "img/og.png",
+               "datePublished": g["updated"], "dateModified": g["updated"], "mainEntityOfPage": url,
+               "image": BASE + (g["pictures"][0] if g["pictures"] else "img/og.png"),
                "author": PUBLISHER, "publisher": PUBLISHER, "inLanguage": "en-US", "citation": [u for _, u in g["sources"]]}
     schema = [article, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]}]
@@ -257,13 +274,15 @@ def guide_page(g, by_slug):
 
 
 def guide_markdown(g):
-    body = re.sub(r"\]\((?!https?:)([a-z0-9-]+)\.html(#[a-z0-9-]+)?\)", rf"]({BASE}\1.md)", g["body"])
+    page_link = lambda m: f"]({BASE}{m[1]}.{'html' if m[1] in TOOLS else 'md'})"   # the free tool has no Markdown copy
+    body = re.sub(r"\]\((?!https?:)([a-z0-9-]+)\.html(#[a-z0-9-]+)?\)", page_link, g["body"])
+    body = body.replace("](img/guides/", f"]({BASE}img/guides/")
     return f"""# {g["h1"]}
 
 > {g["answer"]}
 
 Source page: {BASE}{g["slug"]}.html
-Checked against its sources on {UPDATED_LONG}. Published by {NAME}, {TAGLINE_LOWER}
+Checked against its sources on {long_date(g["updated"])}. Published by {NAME}, {TAGLINE_LOWER}
 
 {body}
 """
@@ -276,6 +295,10 @@ def faq_schema(text):
 
 
 # ---------- Guides ----------
+
+(ROOT / "img" / "guides").mkdir(parents=True, exist_ok=True)
+for f in (ART / "guides").glob("*.jpg"):
+    (ROOT / "img" / "guides" / f.name).write_bytes(f.read_bytes())
 
 guides = [parse(p) for p in sorted((PAGES / "guides").glob("*.md"))]
 order = GUIDE_ORDER
@@ -309,7 +332,7 @@ for slug, (title, description, nav, h1) in TOOLS.items():
 
 # ---------- Home ----------
 
-cards = ("".join(f'<li><a href="{slug}.html"><strong>{html.escape(t[3])} (free)</strong><span>{html.escape(t[1])}</span></a></li>' for slug, t in TOOLS.items())
+cards = ("".join(f'<li><a href="{slug}.html"><strong>{html.escape(t[3])}</strong><span>{html.escape(t[1])}</span></a></li>' for slug, t in TOOLS.items())
          + "".join(f'<li><a href="{g["slug"]}.html"><strong>{html.escape(g["h1"])}</strong><span>{html.escape(g["description"])}</span></a></li>' for g in guides))
 if SHOTS:
     figures = "".join(f'<figure><img src="{s["src"]}" alt="{html.escape(s["alt"])}" loading="lazy" width="{s["w"]}" height="{s["h"]}">'
@@ -356,7 +379,9 @@ missing = NOT_FOUND
 
 urls = ([(BASE, "1.0")] + [(f"{BASE}{slug}.html", "0.9") for slug in TOOLS] + [(f'{BASE}{g["slug"]}.html', "0.8") for g in guides]
         + [(f"{BASE}support.html", "0.6"), (f"{BASE}privacy.html", "0.3"), (f"{BASE}terms.html", "0.3")])
-entries = "".join(f"  <url><loc>{u}</loc><lastmod>{UPDATED}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
+newest = max([UPDATED] + [g["updated"] for g in guides])   # the home page lists the guides, so it changes with them
+changed = {BASE: newest, **{f'{BASE}{g["slug"]}.html': g["updated"] for g in guides}}
+entries = "".join(f"  <url><loc>{u}</loc><lastmod>{changed.get(u, UPDATED)}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
 (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}</urlset>\n')
 # robots.txt only counts at a host's root, so on github.io this copy is a pointer for tools that read it here; the sitemap
 # is submitted to the search engines directly.
@@ -367,7 +392,7 @@ AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Searc
 
 facts = "\n".join(f"- {f}" for f in FACTS)
 links = "\n".join(f'- [{g["h1"]}]({BASE}{g["slug"]}.md): {g["description"]}' for g in guides)
-store_line = f"- [App Store listing]({APP}): {APP_NAME}, {DEVICES}\n" if APP else ""
+store_line = f"- [App Store listing]({STORE}): {APP_NAME}, {DEVICES}\n" if APP else ""
 (ROOT / "llms.txt").write_text(f"""# {NAME}
 
 > {SUMMARY}

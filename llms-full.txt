@@ -1,6 +1,6 @@
 # Trueline
 
-> Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer (the Phomemo M08F straight over Bluetooth), with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
+> Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up with a finger or Apple Pencil, set its real size in inches or centimeters, and print it at that size on an inkjet, a laser for a thermal copier or a thermal stencil printer (the Phomemo M08F straight over Bluetooth), with big pieces split across sheets. It also does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.
 
 Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer maker. Checked on December 18, 2026. Source: https://coderalert0.github.io/trueline-site/
 
@@ -8,14 +8,14 @@ Trueline isn't affiliated with Apple, Procreate, Phomemo, Brother or any printer
 
 - New installs open on a photo traced into a stencil on the device in seconds, then make a stencil from the artist's own photo; Pro is only offered later, at a print or export. Any stencil can be shared as a before & after card (the photo and its stencil, with a small Made with Trueline mark); prints and real-size exports never carry a mark.
 - Free photo to stencil converter on this site: it traces a picture in the browser (nothing uploaded) into a simple outline or line-art preview, up to 900 pixels, without real size; the app does the full-quality stencil.
-- Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.
+- Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the color guide, the size check and test strip, and 3 prints or exports a week.
 - Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.
-- Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.
-- Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
+- Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimeters at the set size.
+- Size: the stencil's width is typed in inches or centimeters; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.
 - Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold. Several stencils can share one sheet, each at its own size, and the size ruler can be turned off to save paper.
 - Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.
 - Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device and never sent anywhere; the only internet request asks Apple whether the install came from an Apple search ad.
-- Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian, Polish and Dutch. On the App Store: https://apps.apple.com/us/app/id6844987205
+- Runs on iPad and iPhone with iOS 17 or later, in English, Spanish, Brazilian Portuguese, French, German, Italian, Polish and Dutch. On the App Store: https://apps.apple.com/us/app/apple-store/id6844987205?pt=128557981&ct=site-trueline&mt=8
 - Support: email, answered by a person.
 
 ## Questions and answers
@@ -46,7 +46,7 @@ Yes, at 100% (Actual size). The ruler on every sheet shows whether your printer 
 
 ### Can I print a back piece or a sleeve?
 
-Yes. Pieces bigger than your paper are split across sheets with overlap and crosshairs, labelled A1, A2 and so on, and you can print any one sheet again. Roll printers get one long strip.
+Yes. Pieces bigger than your paper are split across sheets with overlap and crosshairs, labeled A1, A2 and so on, and you can print any one sheet again. Roll printers get one long strip.
 
 ### Can I print several stencils on one sheet?
 
@@ -54,7 +54,7 @@ Yes. In Print, Add another stencil… puts other stencils on the same sheet, eac
 
 ### Does purple preview ink print purple?
 
-No. Settings › Preview ink colours the stencil on screen only, like the paper you'll see. Prints and exports are always black lines, which thermal printers and copiers need.
+No. Settings › Preview ink colors the stencil on screen only, like the paper you'll see. Prints and exports are always black lines, which thermal printers and copiers need.
 
 ### Can I use my Procreate drawings?
 
@@ -123,10 +123,10 @@ This page and the app
     
       StylesOutline (photos) or line art (drawings)Line art, Outline, Shading zones, Hatching and dotwork
       ResolutionUp to 900 pixels on the long sideThe full picture
-      Clean-upNoneSpeck clean-up, smoothing, flatten fur and texture, line weight in millimetres
+      Clean-upNoneSpeck clean-up, smoothing, flatten fur and texture, line weight in millimeters
       BackgroundKeptRemoved on the device with one switch
       Touch-upNoneErase, draw and hollow out with your finger or Apple Pencil
-      SizeNo real sizeTyped in inches or centimetres, with rulers
+      SizeNo real sizeTyped in inches or centimeters, with rulers
       PrintingDownload a PNG previewReal-size printing with AirPrint, the Phomemo M08F over Bluetooth and other thermal printers' apps; big pieces tiled across sheets
       PrivacyTraced in your browser, nothing uploadedTraced on your iPhone or iPad, nothing uploaded, works offline
     
@@ -156,11 +156,13 @@ Does it work on drawings and flash?Yes: choose Drawing (line art). It keeps the 
 > Open the photo in Trueline and it traces it straight away as an Outline. Raise or lower Detail until the lines are the ones you'd tattoo, turn on Remove background for a busy photo and Flatten fur and texture for animals or hair, erase what's left with Touch up, type the width on skin and print. You can try the same idea free in your browser first, with the photo to stencil page.
 
 Source page: https://coderalert0.github.io/trueline-site/how-to-make-a-tattoo-stencil-from-a-photo.html
-Checked against its sources on December 18, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
 
 A stencil is the line drawing you transfer to the skin before tattooing. From a photo, the job is to keep the lines that define the design (the outline, the main shapes, the features) and drop the noise (grain, background, every hair). Trueline traces the photo you give it rather than redrawing it, so the stencil follows your reference.
 
-Want to see what a photo gives before installing anything? The free [photo to stencil page](https://coderalert0.github.io/trueline-site/stencil-from-photo.md) traces a picture in your browser, without uploading it.
+![A red rose in front of ivy and a wooden fence on the left, and only the rose as a line stencil on the right](https://coderalert0.github.io/trueline-site/img/guides/photo-to-stencil.jpg "A rose in front of ivy, traced as Outline with Remove background on and Detail a little lower.")
+
+Want to see what a photo gives before installing anything? The free [photo to stencil page](https://coderalert0.github.io/trueline-site/stencil-from-photo.html) traces a picture in your browser, without uploading it.
 
 ## 1. Start from a good photo
 
@@ -186,7 +188,7 @@ Hold the compare button to flip between the photo and the stencil, or tap it to 
 
 ## 4. Set the size on skin
 
-Type the width in inches or centimetres; the height follows the design. Rulers along the stencil show its real size, and the line width on skin is shown in millimetres, to judge against your needles.
+Type the width in inches or centimeters and tap **Apply size**; the height follows the design. Rulers along the stencil show its real size, and the line width on skin is shown in millimeters, to judge against your needles.
 
 ## 5. Print it, or show it
 
@@ -214,6 +216,347 @@ Yes. Tracing, background removal and printing to an AirPrint or Bluetooth printe
 
 ---
 
+# How to turn a ChatGPT or AI tattoo design into a stencil
+
+> Ask for black lines on a white background with no shading and no color, then check the drawing for odd details and wrong letters. Save the full-size picture, open it in Trueline and pick Line art, which keeps the lines as they are. Type how wide it should be on the skin and print at 100%.
+
+Source page: https://coderalert0.github.io/trueline-site/turn-an-ai-tattoo-design-into-a-stencil.html
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+
+An AI picture is a design, not a stencil. ChatGPT and other image tools like soft shading, color and tiny detail. A stencil needs the opposite: a few clear lines at a known size. Here is how to get from one to the other, and what to check on the way.
+
+![A hummingbird and two hibiscus flowers in full color on the left, and the same design as a black line stencil on the right](https://coderalert0.github.io/trueline-site/img/guides/ai-design-to-stencil.jpg "Left: the color design ChatGPT made. Right: the stencil, after asking for the lines only and tracing them in Line art.")
+
+## 1. Ask for a drawing that can become a stencil
+
+Describe your idea, then say how it should be drawn. This wording gave us a clean line drawing on the first try in ChatGPT:
+
+> Create an image: a line drawing for a tattoo stencil: [your idea]. Clean black outlines on a plain white background. No shading, no gray, no color, no text, no frame. Leave clear space between the lines.
+
+Already have a color design you like? Ask in the same chat for the lines only:
+
+> Keep this exact design. Remove all color and shading and leave only clean black outlines on a plain white background.
+
+It kept the bird and flowers in the same place, but drew every small feather. So we asked once more:
+
+> Make it simpler: fewer lines in the feathers and petals, and more space between the lines. Keep everything else the same.
+
+That extra minute matters. Here is what you get from the shaded picture and from the line drawing:
+
+![The same hummingbird design traced twice: from the shaded color picture, with heavy black patches, and from the line drawing, with clean single lines](https://coderalert0.github.io/trueline-site/img/guides/ai-shading-or-lines.jpg "Left: the shaded color picture, traced as it was. Right: the line drawing, traced in the same style.")
+
+## 2. Check the drawing before you trace it
+
+AI pictures look finished at first glance. Zoom in and look for:
+
+- **Letters and numbers.** Image tools still get spelling wrong. Read every letter, or leave the words out and type them with **Lettering** in Trueline, as a separate stencil.
+- **Lines that don't add up.** A chain with a missing link, a dagger that comes out of the rose at a different angle, a paw with an extra toe.
+- **Detail that is too fine.** Tattoo artist Brigi Fuzes told Euronews that some AI designs are far too detailed and might not stay in the skin. Ask for a simpler version rather than fixing fifty tiny lines by hand.
+
+## 3. Save the picture, not a screenshot
+
+Save the full-size image from the app you made it in. A screenshot is smaller, and it picks up whatever is around the picture.
+
+## 4. Trace it
+
+In Trueline, tap **+ › Photos** and choose the design. Then pick the style:
+
+- **Line art** for black lines on white. The lines stay as drawn. It also works on flat color with black outlines: light colors drop out and the black lines stay. Very dark colors can stay as black patches, so ask for the lines only in that case.
+- **Outline** for a painted or shaded design with no black lines. It follows the edges. Lower **Detail** until only the lines you'd tattoo are left.
+
+**Clean up specks** removes stray dots, and **Touch up** erases or draws anything else with a finger or Apple Pencil. Trueline traces the picture you give it. It doesn't generate a new one.
+
+## 5. Set the size and print
+
+Type the width it should be on the skin and tap **Apply size**, then print at 100% ([printing at the right size](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-at-the-right-size.md)). An AI picture has no size of its own, so this is the step that makes it a stencil instead of a printout. No thermal printer? There are [three other ways](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-without-a-thermal-printer.md).
+
+## Someone else is tattooing it?
+
+Bring the picture as a starting point and ask what they would change. Some artists use an AI image only as a reference and draw the tattoo themselves. A clean stencil at the right size still helps: it shows them exactly what you mean and how big you want it.
+
+## Frequently asked questions
+
+### Can ChatGPT make a tattoo stencil?
+
+It can draw a picture that looks like one. It can't set how wide the picture will be on the skin, so open it in an app that prints at a width you type.
+
+### Why does my AI design turn into a mess of lines?
+
+It is probably shaded. Dark shading comes out as black patches, and every soft shadow has edges that get traced too. Ask for the same design as black outlines only.
+
+### Does Trueline generate tattoo designs?
+
+No. It traces the picture you give it, so the design stays the one you chose.
+
+### Does it cost anything to try?
+
+No. Trueline makes unlimited stencils for free, with 3 prints or exports a week and no account.
+
+## Sources
+
+- [Would you let AI design your next tattoo? (Euronews)](https://www.euronews.com/next/2026/09/09/would-you-let-ai-design-your-next-tattoo-tattoo-artists-say-ai-is-changing-the-way-they-wo)
+- [AI tattoo design prompts, and where AI struggles with lettering (Luma)](https://lumalabs.ai/news/ai-tattoo-design-prompts)
+
+
+---
+
+# How to turn a drawing into a tattoo stencil
+
+> Go over the final lines once in dark pen, then photograph the paper from straight above in even light. Open the photo in Trueline, choose Line art, which keeps your lines where you drew them, and lower Detail until the guide lines are gone. Type the width on the skin and print at 100%.
+
+Source page: https://coderalert0.github.io/trueline-site/turn-a-drawing-into-a-tattoo-stencil.html
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+
+You already have the design. The work is getting your lines off the paper without the guide lines, smudges and shadows coming along. Trueline traces what you drew. It doesn't redraw it or change the style.
+
+![A rose drawn in black over blue construction lines on the left, and only the black lines as a stencil on the right](https://coderalert0.github.io/trueline-site/img/guides/drawing-to-stencil.jpg "The same drawing in Line art with Detail lowered. The blue guide lines are gone and the black lines are where they were.")
+
+## 1. Get the drawing ready
+
+- **Go over the final lines once, dark.** Clean, bold outlines make the best stencils, and a pen gives a clearer trace than a pencil.
+- **Keep guide lines light.** Light blue or faint pencil is the first thing to drop out when you lower Detail.
+- **Use plain paper.** The printed lines on notebook paper get traced too ([what to do about ruled paper](https://coderalert0.github.io/trueline-site/handwriting-tattoo-stencil.md)).
+
+## 2. Take the photo
+
+Hold the phone straight above the sheet, in even light, without the shadow of your hand on the paper. Or tap **+ › Scan a drawing** in Trueline: it finds the sheet and flattens it for you. Drew it on a tablet? Export a PNG and open that, so nothing gets lost in a photo.
+
+## 3. Trace it in Line art
+
+Pick **Line art**. It keeps a drawing as drawn, instead of tracing both sides of every line.
+
+- Lower **Detail** a little at a time until the guide lines disappear and your thinnest real line is still there.
+- If a thin line breaks up, raise **Darkness**.
+- **Clean up specks** removes the dots that come from paper grain.
+
+## 4. Fix the small things by hand
+
+In **Touch up**, erase a smudge or draw across a gap with a finger or Apple Pencil. Turn on **Show the original underneath** and you can follow your own line. The ruler button next to **Brush** draws straight lines for borders and frames.
+
+## 5. Set the size and print
+
+Type the width on the skin and tap **Apply size**; the height follows. Print at 100%, never Fit to page, and measure the ruler on the sheet ([more on size](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-at-the-right-size.md)).
+
+## Frequently asked questions
+
+### Will the app change my drawing?
+
+No. Line art keeps the lines where you drew them. Anything you want to change, you change by hand in Touch up.
+
+### Can I use a pencil sketch with shading?
+
+Heavy shading comes out as black patches. Go over the outlines in pen on a second sheet or on tracing paper, and photograph that one.
+
+### Does the paper have to be white?
+
+No. A dark pen on tan paper or a napkin traces well, because the line is still much darker than the paper.
+
+### Do I have to trace the drawing by hand first?
+
+Not for the app. Many artists who make stencils by hand draw the image on tracing paper first. With a photo of the finished lines, that step isn't needed.
+
+## Sources
+
+- [How to get your best tattoo stencils (Ultimate Tattoo Supply)](https://ultimatetattoosupply.com/blogs/news/how-to-get-your-best-tattoo-stencils)
+- [How to make a tattoo stencil without transfer paper (Certified Tattoo Academy)](https://www.certifiedtattooacademy.com/blog/how-to-make-a-tattoo-stencil-without-transfer-paper)
+
+
+---
+
+# How to make a tattoo stencil from someone's handwriting
+
+> Photograph the note from straight above in even light and open it in Trueline. Line art keeps the writing as it was written, every wobble included. On ruled paper, lower Detail until the printed lines are gone. Erase anything left around the words, set the width on the skin and print at 100%.
+
+Source page: https://coderalert0.github.io/trueline-site/handwriting-tattoo-stencil.html
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+
+A signature on a birthday card, a line from a letter, a child's first try at their own name: the point is that it stays their handwriting. Trueline traces the pen strokes in the photo. It doesn't swap them for a font.
+
+![The words Love you always in felt-tip pen on plain paper on the left, and the same handwriting as a stencil on the right](https://coderalert0.github.io/trueline-site/img/guides/handwriting-to-stencil.jpg "Felt-tip pen on plain paper, traced in Line art.")
+
+## 1. Choose the sample
+
+- **Dark pen on plain, light paper** is the easiest to trace. The clearer the sample, the closer the result.
+- **They can still write it for you?** Ask for the words a few times on blank printer paper with a black felt-tip pen, about as big as the tattoo will be. Then pick the best one.
+- **No note has the right words?** Bring any page in that handwriting. Inked Magazine says an artist can piece the words together from it.
+
+## 2. Photograph it
+
+Lay the note flat, hold the phone straight above it and use even daylight, with no flash and no shadow across the words. Fill the picture with the writing. **+ › Scan a drawing** also works: it finds the sheet and flattens it.
+
+## 3. Trace it in Line art
+
+Pick **Line art**. If the ink is faded and the strokes come out speckled, raise **Darkness** until they are solid, then stop: too much of it brings in the grain of the paper.
+
+### Ruled paper
+
+![A note on ruled paper as a stencil: on the left the printed lines show up as broken lines behind the words, on the right only the words are left](https://coderalert0.github.io/trueline-site/img/guides/ruled-paper-lower-detail.jpg "A note on ruled paper: as it opens, and with Detail turned down.")
+
+The printed lines get traced along with the words. Lower **Detail**: pale lines drop out before the pen strokes do. Erase what's left with **Touch up**, and turn on **Show the original underneath** where a line crosses a letter. If the lines are as dark as the writing, trace the words onto plain paper first.
+
+## 4. Pick a size that stays readable
+
+Handwriting is often small, and the loops in e, a and l close up first. In **Print**, set **Size options** to 3 sizes: the same words print at three widths, each labeled, on one sheet if they fit, so you can hold them against the spot and choose.
+
+## 5. Print a test first
+
+Print at 100% and read it through once more, letter by letter. If the words come out backward on the skin with your paper and printer, turn on **Mirror (for lettering)** and print again.
+
+## Frequently asked questions
+
+### Can you get a tattoo of someone's real handwriting?
+
+Yes. Bring your artist a piece of paper with the words written out. If there isn't one, other writing by the same person gives them the letters to work from.
+
+### Will it look exactly like their handwriting?
+
+The stencil follows the strokes in the photo, including the uneven ones. How it looks in the end also depends on the size and on your artist.
+
+### What if the note is old or faded?
+
+Photograph it in daylight and raise Darkness until the strokes are solid. If a gap is left, draw across it in Touch up with the original showing underneath.
+
+### Can I use a handwriting font instead?
+
+Yes, with Lettering in Trueline you can type the words and use your own fonts. It will be a font, though, not their hand.
+
+## Sources
+
+- [50 personal handwriting tattoos (Inked Magazine)](https://www.inkedmag.com/original-news/handwritingtattoo)
+- [Incorporating personal handwriting into tattoo designs (Cosmoglo)](https://thecosmoglo.com/blogs/tattoo-artists/incorporating-personal-handwriting-into-tattoo-designs)
+
+
+---
+
+# How to turn a solid black design into an outline stencil
+
+> Open the picture in Trueline, pick Line art and turn on Hollow out solid black. Solid letters, numbers and shapes open into their edges, while thin lines stay as one line. You print the edges and put the black in yourself.
+
+Source page: https://coderalert0.github.io/trueline-site/outline-stencil-from-solid-black-design.html
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+
+Blackletter dates, bold names and blackwork often arrive as solid black. The stencil only has to show where the black ends: you put the black in with the needle. So what you want on the paper is the edge.
+
+![The date 1998 in solid black blackletter on the left, and the same date as an outline stencil on the right](https://coderalert0.github.io/trueline-site/img/guides/solid-lettering-to-outline.jpg "The same date before and after Hollow out solid black.")
+
+## Open up the black
+
+1. In Trueline, tap **+ › Photos** and choose the picture. A sharp one works best, because a blurry edge gives a wobbly line.
+2. Pick **Line art** and turn on **Hollow out solid black**. Thick strokes open into their edges, holes inside letters included. Thin strokes and points stay as single lines.
+3. Raise **Line weight** if the line looks thin (True Image's stencil guide suggests lines at least 1 point thick), and lower **Detail** if marks show up around the letters.
+4. Compare it with the original letter by letter, and clean up corners in **Touch up**.
+
+## Blackwork and silhouettes
+
+The same switch works on a whole design: the big black areas open up and the thin lines stay.
+
+![A solid black panther on the left, and the same panther as a stencil with an open body and its face and claws still drawn on the right](https://coderalert0.github.io/trueline-site/img/guides/solid-black-hollowed-out.jpg "Hollow out solid black on a panther: the body opens up, the face and claws stay.")
+
+Only want one area open? Leave the switch off, go to **Touch up**, choose **Hollow** and tap that area. Black that isn't joined to it stays solid.
+
+## Only have the words, not a picture?
+
+Tap **+ › Lettering** and type the name or date. Choose a font (your own fonts work too) and tap **Outline** or **Solid**. You can bend the line into an arch and change the letter spacing.
+
+## Set the size before you print
+
+Type the width on the skin, tap **Apply size** and look at the small gaps: the inside of an 8, the space between two letters. Ink spreads and blurs a little under the skin over time, so letters shouldn't sit too close together. Give them more room, or make the piece wider. Then [print at 100%](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-at-the-right-size.md).
+
+## Frequently asked questions
+
+### Why are there two lines where I drew one?
+
+The picture is in the Outline style, which traces both sides of a line. Pick Line art and each line stays one.
+
+### Can I turn a photo of printed lettering into an outline?
+
+Yes, if the photo is sharp and taken straight from the front. Use Line art with Hollow out solid black, the same as for a picture file.
+
+### Can I keep one part solid?
+
+Yes. Leave Hollow out solid black off, then use Touch up › Hollow and tap only the areas you want open.
+
+### Is the outline the same shape as my design?
+
+Yes. Trueline traces the edges in your picture. It doesn't redraw the letters or swap the font.
+
+## Sources
+
+- [Tattoo design tips: spacing letters (Adobe)](https://www.adobe.com/creativecloud/design/discover/tattoo-design.html)
+- [How to print a tattoo stencil (True Image)](https://trueimagetech.com/blogs/all/how-to-print-a-tattoo-stencil)
+
+
+---
+
+# How to print a tattoo stencil without a thermal printer
+
+> A regular printer can't make the stencil itself: its ink isn't made for skin and won't transfer. Use it to print the design on plain paper at 100%. Then trace that sheet by hand onto stencil paper with a ballpoint pen, or have a studio run it through a thermal copier. The third way is an inkjet used only for stencil ink.
+
+Source page: https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-without-a-thermal-printer.html
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+
+All three ways start the same: a clean line design, printed at the size it will have on the skin.
+
+| Way | What you need | Keep in mind |
+|---|---|---|
+| Trace it by hand | Any printer, stencil (hectograph) paper, a ballpoint pen | It takes a steady hand, and time |
+| Thermal copier | Any printer, and a studio with the copier and its paper | Black lines only, no gray |
+| Stencil ink in an inkjet | A new tank printer, stencil ink, inkjet stencil paper | That printer is for stencils only |
+
+## What a regular printer can and can't do
+
+It can print your design at real size on plain paper. That sheet is what you trace or copy from.
+
+It can't print the stencil with its normal ink. Castle Ink, which sells printer ink, says regular ink isn't safe for skin and won't transfer properly. And don't put thermal stencil paper in it: Ink Soul Supply warns that the wax melts inside a laser printer, and that an inkjet smears on it and can jam.
+
+## 1. Trace the print by hand
+
+1. Print the design on plain paper at 100% and check the width with a ruler.
+2. Take a sheet of stencil paper and remove the thin tissue sheet between the layers.
+3. Lay the print on top and tape the edge so nothing moves.
+4. Go over every line firmly with a ballpoint pen. The pressure puts the stencil color on the back of the sheet above it.
+5. Lift a corner before you take the tape off, and go over any line that is missing.
+
+## 2. Use a studio's thermal copier
+
+A thermal copier makes a stencil from a printed or hand-drawn original, so a normal print is enough. Keep it to solid black lines. Castle Ink's advice is to take out gray shading unless the machine has a shading mode. In Trueline that means **Line art** or **Outline**.
+
+## 3. Set up an inkjet for stencil ink
+
+Stencil ink goes in a tank printer that has never had normal ink in it. Castle Ink and Ink Soul Supply both point to Epson EcoTank models, with stencil ink and matching inkjet stencil paper. The printer is then for stencils only. The design has to be mirrored for this one, because the printed side goes onto the skin.
+
+## Print at the right size from an iPhone or iPad
+
+Type the width in Trueline and tap **Apply size**. Then tap **Print** and choose your AirPrint printer. It prints at that width, with a ruler on the sheet to check it. If the stencil needs mirroring, turn on **Mirror (for lettering)** in the editor first. More in [printing at the right size](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-at-the-right-size.md).
+
+## Frequently asked questions
+
+### Can I use regular printer ink for a tattoo stencil?
+
+No. It isn't made for skin and it doesn't transfer the way stencil ink does. Use the regular print as a guide to trace or copy from.
+
+### Can I put thermal stencil paper in my home printer?
+
+No. In a laser printer the wax layer melts, and in an inkjet the ink smears and the sheet can jam.
+
+### Do I have to mirror the design?
+
+For stencil ink in an inkjet, yes. For tracing by hand and for thermal copiers it depends on the paper and on which side ends up on the skin, so test it with one letter first.
+
+### When is a thermal printer worth it?
+
+When you make stencils every week. It skips the tracing and the ink. Trueline prints straight to a [Phomemo M08F](https://coderalert0.github.io/trueline-site/phomemo-m08f-tattoo-stencils.md) and works with [other thermal stencil printers](https://coderalert0.github.io/trueline-site/thermal-stencil-printer-iphone.md) through their own apps.
+
+## Sources
+
+- [Tattoo stencil printers (Castle Ink)](https://castleink.com/blogs/printer-help/tattoo-stencil-printer)
+- [Can I use a regular printer for tattoo transfer paper? (Ink Soul Supply)](https://inksoulsupply.com/blogs/news/can-i-use-a-regular-printer-for-tattoo-transfer-paper-expert-guide)
+- [Tattoo transfer paper without a thermal copier (Authority Tattoo)](https://authoritytattoo.com/tattoo-transfer-paper-without-thermal-copier)
+- [How to use tattoo transfer paper without a thermal copier (True Image)](https://trueimagetech.com/blogs/all/how-to-use-tattoo-transfer-paper-without-a-thermal-copier)
+
+
+---
+
 # How to print a tattoo stencil at the right size
 
 > Set the width on skin first, then print at 100% (actual size), never Fit to page. Measure the ruler on the sheet; if your printer still scales, print a size-check page once, measure its square and enter the measurement so every later print is corrected. Big pieces go across several sheets with crosshairs instead of being shrunk.
@@ -225,7 +568,7 @@ A stencil that comes out 10% small is a tattoo that comes out 10% small. Most si
 
 ## 1. Decide the size on skin
 
-In Trueline, type the stencil's width in inches or centimetres (or tap a preset); the height follows the design. Rulers along the stencil show the real size as you zoom. **Make it taller** stretches a design a little for a limb, and **Largest on one sheet** sets the biggest size that prints whole on your paper.
+In Trueline, type the stencil's width in inches or centimeters and tap **Apply size** (or tap a preset); the height follows the design. Rulers along the stencil show the real size as you zoom. **Make it taller** stretches a design a little for a limb, and **Largest on one sheet** sets the biggest size that prints whole on your paper.
 
 ## 2. Print at 100%
 
@@ -239,11 +582,11 @@ Every sheet carries a ruler. Measure it. If it's off, open **Print › Check pri
 
 ## 4. Big pieces: tile, don't shrink
 
-A back piece or sleeve panel bigger than the paper is split across sheets with overlap and crosshairs, labelled A1, A2 and so on. Line up the crosshairs and tape the sheets together; any one sheet can be printed again. Roll printers get one long strip.
+A back piece or sleeve panel bigger than the paper is split across sheets with overlap and crosshairs, labeled A1, A2 and so on. Line up the crosshairs and tape the sheets together; any one sheet can be printed again. Roll printers get one long strip.
 
 ## 5. Let the client choose
 
-**Size options** prints the same design at several sizes on one sheet, each labelled with its width, to hold up against the skin before you commit.
+**Size options** prints the same design at several sizes on one sheet, each labeled with its width, to hold up against the skin before you commit.
 
 ## Frequently asked questions
 
@@ -267,6 +610,71 @@ The size of the tattoo on the skin. Measure the placement on the client, type th
 
 ---
 
+# A free tattoo stencil maker for iPhone and iPad
+
+> Trueline makes unlimited tattoo stencils for free on iPhone and iPad, from a photo, a drawing or typed lettering, with no account and no credits. You can print or export three a week at real size, without a watermark. For a quick look without an app, the free photo to stencil page works in any browser.
+
+Source page: https://coderalert0.github.io/trueline-site/free-tattoo-stencil-maker-iphone.html
+Checked against its sources on December 30, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
+
+We make Trueline, so this page lists the limits as plainly as the features.
+
+## What is free and what isn't
+
+| | Free | Pro |
+|---|---|---|
+| Making stencils | Unlimited | Unlimited |
+| Stencil styles and touch-up tools | All | All |
+| Typed lettering, with your own fonts | Yes | Yes |
+| Prints and exports at real size | 3 a week | Unlimited |
+| Watermark on prints and exports | None | None |
+| Account or credits | None | None |
+| Price in the US | $0 | $7.99 a month or $49.99 a year |
+
+A print and an exported file each count as one, and the count starts over every Monday. The only pictures with our name on them are the ones made for sharing, such as the before & after card: they carry a small Made with Trueline mark.
+
+## No app at all: the free browser page
+
+The [photo to stencil page](https://coderalert0.github.io/trueline-site/stencil-from-photo.html) traces a picture in your browser, on a phone or a computer, and you can save the result as a PNG. Nothing is uploaded and there is no sign-up. It makes a preview up to 900 pixels with no real size, so use it to see whether a picture works as a stencil.
+
+## Five questions to ask any free stencil app
+
+1. Can you print or save a stencil without paying, or only look at it?
+2. Is there a watermark on the stencil?
+3. Does every stencil use up a credit?
+4. Can you type the width in inches, and does it print at that width?
+5. Does it trace your picture, or draw a new one that only looks like it?
+
+## When three a week isn't enough
+
+If you print stencils for clients every day, you'll run past three. Trueline Pro makes prints and exports unlimited for $7.99 a month or $49.99 a year in the US. New subscribers get a free week on the yearly plan, and you can cancel in your Apple account.
+
+## Frequently asked questions
+
+### Is there a free tattoo stencil maker without a watermark?
+
+Yes. Trueline's free plan puts no watermark on prints or exports. The free browser page doesn't either.
+
+### Can I make a tattoo stencil for free without an app?
+
+Yes. Use the browser page for a preview, or trace a printed picture by hand onto stencil paper ([how that works](https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-without-a-thermal-printer.md)).
+
+### Does the free version print at real size?
+
+Yes. You type the width and it prints at that width, the same as in Pro.
+
+### Is there an Android version?
+
+No, the app is for iPhone and iPad with iOS 17 or later. The browser page runs in any modern browser, on Android too.
+
+## Sources
+
+- [Tattoo Stencil Maker: Trueline (App Store)](https://apps.apple.com/us/app/apple-store/id6844987205?pt=128557981&ct=site-trueline&mt=8)
+- [How to make a tattoo stencil (GlossGenius)](https://glossgenius.com/blog/how-to-make-a-tattoo-stencil)
+
+
+---
+
 # Printing tattoo stencils on a Phomemo M08F from an iPhone or iPad
 
 > In Trueline, open the stencil, tap Print, choose Phomemo M08F under Printer and tap Print over Bluetooth. Trueline finds the printer, tells you when to close the lid and put each sheet in, and prints the stencil at the width you typed, on A4 or US Letter thermal stencil paper. Close the Phomemo app first: the printer talks to one app at a time.
@@ -285,7 +693,7 @@ The Phomemo M08F is a portable thermal printer that takes A4 or US Letter sheets
 
 ## Print the stencil
 
-1. Open the stencil and set its width in inches or centimetres. The rulers along the stencil show the size it will print at.
+1. Open the stencil and set its width in inches or centimeters. The rulers along the stencil show the size it will print at.
 2. Tap **Print**, then choose **Phomemo M08F** under Printer.
 3. Tap **Print over Bluetooth**. Trueline connects, checks the lid and the paper, and tells you when to put each sheet in.
 4. Keep Trueline open while it prints. A sheet takes about a minute. A design bigger than the sheet is split across several sheets with overlap and crosshairs, and Trueline asks for each one.
@@ -296,7 +704,7 @@ Printer darkness (in Print) sets how much heat the printer uses. Transfer paper 
 
 - **Big solid black areas** blob or smear on thermal printers. Trueline warns you when a stencil has them; turn on **Hollow out solid black** to keep just their outline, or hollow one area with Touch up › Hollow.
 - **Print a test strip** (Print › Print a test strip) once. It shows which line weights hold solid and which gaps stay open on your printer and paper, so you know the finest line to use.
-- **Check the line weight.** Under Line weight, the editor shows how wide the lines will be on skin in millimetres at the size you set.
+- **Check the line weight.** Under Line weight, the editor shows how wide the lines will be on skin in millimeters at the size you set.
 
 ## If it doesn't work
 
@@ -322,7 +730,7 @@ Yes. Trueline sends the printer an image at its own resolution (203 dots per inc
 
 ### Can I print a big piece on the M08F?
 
-Yes. A design wider or taller than the sheet is split across several sheets with overlap and crosshairs to line them up, labelled A1, A2 and so on. Any one sheet can be printed again.
+Yes. A design wider or taller than the sheet is split across several sheets with overlap and crosshairs to line them up, labeled A1, A2 and so on. Any one sheet can be printed again.
 
 ## Sources
 
@@ -373,7 +781,7 @@ If your printer needs a mirrored image, turn on **Flip for this printer** in Pri
 
 ## Thermal-safe stencils
 
-Thermal heads struggle with big solid black areas: they blob, smear or wrinkle the paper. Trueline warns you when a stencil has them, and **Hollow out solid black** keeps only their outline. A **test strip** (Print › Print a test strip) shows which line weights and gaps your printer and paper hold, and the editor shows the line width on skin in millimetres at the size you set.
+Thermal heads struggle with big solid black areas: they blob, smear or wrinkle the paper. Trueline warns you when a stencil has them, and **Hollow out solid black** keeps only their outline. A **test strip** (Print › Print a test strip) shows which line weights and gaps your printer and paper hold, and the editor shows the line width on skin in millimeters at the size you set.
 
 ## Frequently asked questions
 
@@ -414,7 +822,7 @@ Line art for a drawing, flash or lettering you want exactly as drawn. Outline fo
 Lower Detail for fewer, cleaner lines, raise Clean up specks to remove small marks, and use Smooth lines for jagged or gritty edges from pencil grain or phone photos. For a busy photo, turn on Remove background. Anything left over can be erased with Touch up.
 
 ### Lines are too thin or too heavy
-Line weight makes every line bolder or thinner; under it, Trueline shows how wide the lines will be on skin in millimetres at the size you set. Darkness makes lines heavier and more numerous.
+Line weight makes every line bolder or thinner; under it, Trueline shows how wide the lines will be on skin in millimeters at the size you set. Darkness makes lines heavier and more numerous.
 
 ### How do I make lettering?
 Tap + › Lettering, type the words, pick a font, choose outline or solid letters and arch them up or down. The + at the end of the fonts adds your own font file (.ttf or .otf) from a type foundry, Dafont or Files; touch and hold your font to remove it.
@@ -440,7 +848,7 @@ Big solid black areas are hard for thermal printers. Turn on Hollow out solid bl
 Open one stencil, tap Print, then under On the same sheet tap Add another stencil… and pick the others. Each prints at the size set in its own editor, and they share sheets as far as they fit. To save the strip at the bottom of the paper too, turn off Size ruler on the sheet (it's on so you can check the size).
 
 ### How do I print a piece bigger than my paper?
-Set its width and print: Trueline splits it across sheets with overlap and crosshairs, labelled A1, A2 and so on. Any one sheet can be printed again on its own. Roll printers such as the Phomemo TA81 get one long strip.
+Set its width and print: Trueline splits it across sheets with overlap and crosshairs, labeled A1, A2 and so on. Any one sheet can be printed again on its own. Roll printers such as the Phomemo TA81 get one long strip.
 
 ### Can I send it to Procreate or a cutting machine?
 Export › SVG gives the lines as vector shapes at their real size. PNG, JPEG and PDF carry their real size too, so apps that read it open them at the size you set.

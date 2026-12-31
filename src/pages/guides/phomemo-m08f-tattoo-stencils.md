@@ -17,7 +17,7 @@ The Phomemo M08F is a portable thermal printer that takes A4 or US Letter sheets
 
 ## Print the stencil
 
-1. Open the stencil and set its width in inches or centimetres. The rulers along the stencil show the size it will print at.
+1. Open the stencil and set its width in inches or centimeters. The rulers along the stencil show the size it will print at.
 2. Tap **Print**, then choose **Phomemo M08F** under Printer.
 3. Tap **Print over Bluetooth**. Trueline connects, checks the lid and the paper, and tells you when to put each sheet in.
 4. Keep Trueline open while it prints. A sheet takes about a minute. A design bigger than the sheet is split across several sheets with overlap and crosshairs, and Trueline asks for each one.
@@ -28,7 +28,7 @@ Printer darkness (in Print) sets how much heat the printer uses. Transfer paper 
 
 - **Big solid black areas** blob or smear on thermal printers. Trueline warns you when a stencil has them; turn on **Hollow out solid black** to keep just their outline, or hollow one area with Touch up › Hollow.
 - **Print a test strip** (Print › Print a test strip) once. It shows which line weights hold solid and which gaps stay open on your printer and paper, so you know the finest line to use.
-- **Check the line weight.** Under Line weight, the editor shows how wide the lines will be on skin in millimetres at the size you set.
+- **Check the line weight.** Under Line weight, the editor shows how wide the lines will be on skin in millimeters at the size you set.
 
 ## If it doesn't work
 
@@ -54,7 +54,7 @@ Yes. Trueline sends the printer an image at its own resolution (203 dots per inc
 
 ### Can I print a big piece on the M08F?
 
-Yes. A design wider or taller than the sheet is split across several sheets with overlap and crosshairs to line them up, labelled A1, A2 and so on. Any one sheet can be printed again.
+Yes. A design wider or taller than the sheet is split across several sheets with overlap and crosshairs to line them up, labeled A1, A2 and so on. Any one sheet can be printed again.
 
 ## Sources
 

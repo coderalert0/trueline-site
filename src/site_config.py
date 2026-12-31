@@ -5,7 +5,10 @@ from datetime import date
 BASE = "https://coderalert0.github.io/trueline-site/"
 PREFIX = "/trueline-site/"
 APP_ID = "6844987205"   # the App Store Connect Apple ID (digits)
-APP = f"https://apps.apple.com/us/app/id{APP_ID}" if APP_ID else ""
+APP = f"https://apps.apple.com/us/app/id{APP_ID}" if APP_ID else ""   # the plain address, for structured data
+# Every link a visitor can tap carries one campaign tag, so App Store Connect (Analytics › Campaigns) counts the downloads
+# this site brings. One tag for the whole site: Apple shows a campaign only from five people on.
+STORE = f"https://apps.apple.com/us/app/apple-store/id{APP_ID}?pt=128557981&ct=site-trueline&mt=8" if APP_ID else ""
 NAME = "Trueline"
 APP_NAME = "Tattoo Stencil Maker: Trueline"
 ACCENT = (109, 46, 149)   # #6D2E95, the app's accent purple
@@ -23,17 +26,19 @@ HOME_DESCRIPTION = ("Turn a photo, drawing or flash into a clean tattoo stencil 
                     "its real size. Unlimited stencils free, no account, no credits.")
 SUMMARY = ("Trueline turns a photo, a drawing or flash into a clean tattoo stencil on the iPad or iPhone, traced from the "
            "picture rather than redrawn, in four styles: line art, outline, shading zones and hatching. Artists touch it up "
-           "with a finger or Apple Pencil, set its real size in inches or centimetres, and print it at that size on an "
+           "with a finger or Apple Pencil, set its real size in inches or centimeters, and print it at that size on an "
            "inkjet, a laser for a thermal copier or a thermal stencil printer (the Phomemo M08F straight over Bluetooth), with big pieces split across sheets. It also "
            "does typed lettering and a try-on-skin mock-up. There's no account, no credits, and pictures stay on the device.")
-STATUS = (f"On the App Store: {APP}" if APP else
+STATUS = (f"On the App Store: {STORE}" if APP else
           "Coming soon to the App Store (not yet available). This site describes the app and its planned prices.")
 NAV = [("Features", "how"), ("Printing", "printing"), ("Pricing", "pricing")]
 OG_ALT = "Trueline, the tattoo stencil maker for iPad and iPhone: your design, traced and printed at its real size"
 CARD_LINES = ("Your design, traced,", "at its real size.")
 CARD_SUB = ("Tattoo stencil maker for iPad and iPhone.", "Unlimited stencils free. No credits.")
 CTA = ("Stencils from your own art", "Traced, not redrawn, touched up with Apple Pencil and printed at its real size. Unlimited stencils free, no account.")
-GUIDE_ORDER = ["how-to-make-a-tattoo-stencil-from-a-photo", "print-a-tattoo-stencil-at-the-right-size", "phomemo-m08f-tattoo-stencils",
+GUIDE_ORDER = ["how-to-make-a-tattoo-stencil-from-a-photo", "turn-an-ai-tattoo-design-into-a-stencil", "turn-a-drawing-into-a-tattoo-stencil",
+               "handwriting-tattoo-stencil", "outline-stencil-from-solid-black-design", "print-a-tattoo-stencil-without-a-thermal-printer",
+               "print-a-tattoo-stencil-at-the-right-size", "free-tattoo-stencil-maker-iphone", "phomemo-m08f-tattoo-stencils",
                "thermal-stencil-printer-iphone"]
 # Free tools: src/pages/<slug>.body.html, a page each, in the sitemap and llms.txt, linked from the home page and the footer.
 # They run in the browser only (stencil-demo.js): nothing is uploaded.
@@ -43,21 +48,22 @@ TOOLS = {
                            "Photo to stencil", "Free photo to stencil converter"),
 }
 GUIDE_NOTE = "Guides summarize public sources."
+PICTURE_NOTE = "The example pictures were made for these guides, some of them with AI. The stencils beside them are what Trueline traced."
 CATEGORY = "DesignApplication"
 FEATURE_LIST = ["Four stencil styles: line art, outline, shading zones, hatching", "Dotwork shading", "Background removal on the device",
-                "Touch-up with finger or Apple Pencil", "Real size in inches or centimetres, with size rulers",
+                "Touch-up with finger or Apple Pencil", "Real size in inches or centimeters, with size rulers",
                 "Real-size printing with AirPrint, Bluetooth (Phomemo M08F) and thermal printers' apps", "Big pieces split across sheets with overlap and crosshairs", "Several stencils on one sheet",
                 "Print size check and test strip", "PNG, JPEG, PDF and SVG export", "Lettering with your own fonts",
-                "Try on skin, curved round the limb", "Colour and grey guide", "Unlimited prints and exports (Pro)"]
+                "Try on skin, curved around the limb", "Color and gray guide", "Unlimited prints and exports (Pro)"]
 OFFERS = [("Trueline (free, unlimited stencils, 3 prints or exports a week)", "0"), ("Trueline Pro, monthly", "7.99"),
           ("Trueline Pro, yearly", "49.99")]
 FACTS = [
     "New installs open on a photo traced into a stencil on the device in seconds, then make a stencil from the artist's own photo; Pro is only offered later, at a print or export. Any stencil can be shared as a before & after card (the photo and its stencil, with a small Made with Trueline mark); prints and real-size exports never carry a mark.",
     "Free photo to stencil converter on this site: it traces a picture in the browser (nothing uploaded) into a simple outline or line-art preview, up to 900 pixels, without real size; the app does the full-quality stencil.",
-    "Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the colour guide, the size check and test strip, and 3 prints or exports a week.",
+    "Free, with no account and no credits: unlimited stencils in every style, touch-ups, lettering, try on skin, the color guide, the size check and test strip, and 3 prints or exports a week.",
     "Trueline Pro costs $7.99 a month or $49.99 a year (new subscribers get a 1-week free trial on the yearly plan), in the US. It makes prints and exports unlimited, including big pieces tiled across sheets.",
-    "Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimetres at the set size.",
-    "Size: the stencil's width is typed in inches or centimetres; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.",
+    "Stencil styles: Line art keeps the lines of a drawing, flash or lettering exactly as drawn; Outline traces a photo; Shading zones adds the borders of light, mid and dark areas; Hatching adds hatching, or dots for dotwork, in the shadows. Detail, darkness, clean-up, smoothing and line weight are adjustable, and the line weight is shown in millimeters at the set size.",
+    "Size: the stencil's width is typed in inches or centimeters; rulers along the stencil show its real size as you zoom. Printing keeps that size: AirPrint prints directly (including Brother PocketJet PJ-773 and PJ-883 on Wi-Fi), the Phomemo M08F prints straight from Trueline over Bluetooth with a printer darkness setting, other thermal stencil printers (Phomemo M832 and TA81, MHT-P8008, VEVOR and others) get an image exactly as wide as their paper through their own app, and files carry their real size.",
     "Big pieces are split across sheets with overlap and crosshairs, any one sheet can be printed again, and roll printers get one long strip. A one-time size check corrects printers that scale, and a test strip shows which line weights a printer and paper hold. Several stencils can share one sheet, each at its own size, and the size ruler can be turned off to save paper.",
     "Bring pictures in from Photos, the camera, Files, the clipboard, Procreate, Clip Studio or Mail (PNG, JPEG, HEIC, TIFF, PSD or PDF), or scan a drawing on paper and straighten it.",
     "Privacy: no account, no server, no analytics, no advertising and no third-party code. Pictures, stencils and fonts are processed and stored on the device and never sent anywhere; the only internet request asks Apple whether the install came from an Apple search ad.",

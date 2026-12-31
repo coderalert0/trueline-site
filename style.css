@@ -116,6 +116,11 @@ section[id], h2[id] { scroll-margin-top:80px; }
 .answer { background:var(--answer-bg); border:1px solid var(--answer-line); border-radius:var(--radius); padding:20px 22px; margin:22px 0; }
 .answer h2 { font-size:15px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink); margin:0 0 6px; } .answer p { margin:0; color:var(--text); font-size:18px; }
 .toc { background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:14px 20px; } .toc ul { margin:6px 0 0; padding-left:18px; }
+.guide blockquote { margin:14px 0; padding:14px 18px; background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:14px; }
+.guide blockquote p { margin:0; color:var(--text); }
+.pic { margin:24px 0; }
+.pic img { display:block; width:100%; height:auto; border-radius:16px; border:1px solid var(--line); background:#fff; }
+.pic figcaption { color:var(--muted); font-size:15px; margin-top:8px; }
 .app-cta { display:flex; gap:18px; align-items:center; justify-content:space-between; flex-wrap:wrap; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:40px 0 0; }
 .app-cta h2 { margin:0 0 4px; font-size:22px; } .app-cta p { margin:0; color:var(--body); }
 .sources ul, .related ul { padding-left:18px; }

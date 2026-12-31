@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from site_config import BASE, PREFIX
+from site_config import BASE, PREFIX, STORE
 errors = []
 
 
@@ -40,6 +40,14 @@ class Page(HTMLParser):
             self.links.append(a.get("href") or a.get("src") or "")
         if tag == "img" and "alt" not in a:
             errors.append(f"{self.name}: image without alt")
+        if tag == "img" and (a.get("src") or "").startswith("img/guides/"):
+            if len(a.get("alt", "")) < 30:
+                errors.append(f"{self.name}: {a['src']} needs a description of what it shows")
+            if not a.get("width") or not a.get("height"):
+                errors.append(f"{self.name}: {a['src']} has no size, so the page jumps while it loads")
+        # A tap on any App Store link has to carry the site's campaign tag, or its download can't be counted.
+        if tag == "a" and "apps.apple.com" in (a.get("href") or "") and a["href"] != STORE:
+            errors.append(f"{self.name}: App Store link without the campaign tag: {a['href']}")
         if tag == "h1":
             self.h1 += 1
         if tag == "title":
@@ -127,6 +135,14 @@ for name, p in parsed.items():
             errors.append(f"{name}: broken link {link}")
         elif anchor and resolved.suffix == ".html" and resolved.name in parsed and anchor not in parsed[resolved.name].ids:
             errors.append(f"{name}: link {link} points at a missing anchor")
+
+for picture in (ROOT / "img" / "guides").glob("*.jpg"):
+    if picture.stat().st_size > 260_000:
+        errors.append(f"{picture.name}: {picture.stat().st_size // 1000} KB is heavy for a phone")
+    if not any(f"img/guides/{picture.name}" in p.links for p in parsed.values()):
+        errors.append(f"{picture.name}: no page uses this picture")
+if len(STORE.split("ct=")[1].split("&")[0]) > 30:
+    errors.append("the campaign tag is longer than Apple's 30 characters")
 
 for url in sitemap:
     path = url.replace(BASE, "") or "index.html"
