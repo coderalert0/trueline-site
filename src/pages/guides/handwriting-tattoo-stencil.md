@@ -3,7 +3,7 @@ title: How to Make a Handwriting Tattoo Stencil from a Note · Trueline
 description: Turn a handwritten note, card or signature into a tattoo stencil that keeps the real handwriting: the photo, faded ink, ruled paper, size and printing.
 h1: How to make a tattoo stencil from someone's handwriting
 nav: Handwriting stencil
-answer: Photograph the note from straight above in even light and open it in Trueline. Line art keeps the writing as it was written, every wobble included. On ruled paper, first turn up Exposure in the Photos app until the printed lines fade. Erase anything left around the words, set the width on the skin and print at 100%.
+answer: Photograph the note from straight above in even light and open it in Trueline. Line art keeps the writing as it was written, every wobble included. On ruled paper, first turn Exposure and Brightness all the way up in the Photos app: the printed lines fade and the pen stays. Then set the width on the skin and print at 100%.
 related: turn-a-drawing-into-a-tattoo-stencil, outline-stencil-from-solid-black-design, print-a-tattoo-stencil-at-the-right-size
 updated: 2026-12-30
 ---
@@ -29,14 +29,15 @@ Pick **Line art**. If the ink is faded and the strokes come out speckled, raise 
 
 The printed lines are ink too, so they get traced along with the words. The sliders in the app don't take out normal blue lines. Brightening the photo first does:
 
-1. Open the photo in the **Photos** app, tap **Edit** (the sliders icon on newer iPhones) and pick **Exposure**.
-2. Drag it up until the blue lines fade into the white paper. All the way up is fine, because black pen stays dark.
-3. Tap the check mark, then open the photo in Trueline.
-4. If faint pieces of a line are left, lower **Detail** until they are gone, or erase them with **Touch up**.
+1. Open the photo in the **Photos** app and tap **Edit** (the sliders icon on newer iPhones).
+2. Pick **Exposure** and drag it all the way up.
+3. Do the same with **Brightness**. The blue lines fade into the white paper, and the pen strokes stay.
+4. Tap the check mark, then open the photo in Trueline.
+5. If a faint piece of a line is still there, lower **Detail** until it is gone, or erase it with **Touch up**.
 
-![The same note on blue-ruled paper twice: as photographed, where the stencil has black lines through the words, and with Exposure all the way up, where only the words are left in the stencil](img/guides/ruled-paper-exposure-up.jpg "Top: the photo as taken, and its stencil. Bottom: the same photo with Exposure all the way up, and its stencil with Detail turned down.")
+![The same note on blue-ruled paper twice: as photographed, where the stencil has black lines through the words, and with Exposure and Brightness all the way up, where only the words are left](img/guides/ruled-paper-brightened.jpg "Top: the photo as taken, and its stencil. Bottom: the same photo with Exposure and Brightness all the way up, and its stencil.")
 
-This works when the pen is much darker than the lines. If the writing is as pale as the lines, trace the words onto plain paper with a black pen and photograph that.
+Black and blue pen are dark enough for this, even in a photo that came out too dark. Pencil isn't: it fades out along with the lines. For a pencil note, trace the words onto plain paper with a black pen and photograph that.
 
 ## 4. Pick a size that stays readable
 

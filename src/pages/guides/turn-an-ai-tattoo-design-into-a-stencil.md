@@ -35,6 +35,7 @@ AI pictures look finished at first glance. Zoom in and look for:
 
 - **Letters and numbers.** Image tools still get spelling wrong. Read every letter, or leave the words out and type them with **Lettering** in Trueline, as a separate stencil.
 - **Lines that don't add up.** A chain with a missing link, a dagger that comes out of the rose at a different angle, a paw with an extra toe.
+- **Parts that grow into each other.** Color hides this, black lines don't. In our first version of the hummingbird above, the beak ran straight into the middle of the flower and became part of it. We asked for a beak that stops just short of the flower, and that fixed it.
 - **Detail that is too fine.** Tattoo artist Brigi Fuzes told Euronews that some AI designs are far too detailed and might not stay in the skin. Ask for a simpler version rather than fixing fifty tiny lines by hand.
 
 ## 3. Save the picture, not a screenshot
