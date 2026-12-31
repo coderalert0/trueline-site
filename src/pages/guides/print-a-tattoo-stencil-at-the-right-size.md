@@ -1,6 +1,6 @@
 ---
 title: How to Print a Tattoo Stencil at the Right Size · Trueline
-description: Why stencils print too small or too big, and how to print a tattoo stencil at exactly the size you set from an iPhone or iPad, on any printer.
+description: Why a tattoo stencil prints the wrong size, too small or too big, and how to print it at the size you set from an iPhone or iPad.
 h1: How to print a tattoo stencil at the right size
 nav: Print at the right size
 answer: Set the width on skin first, then print at 100% (actual size), never Fit to page. Measure the ruler on the sheet; if your printer still scales, print a size-check page once, measure its square and enter the measurement so every later print is corrected. Big pieces go across several sheets with crosshairs instead of being shrunk.
@@ -32,9 +32,9 @@ A back piece or sleeve panel bigger than the paper is split across sheets with o
 
 ## Frequently asked questions
 
-### Why is my stencil smaller than the size I set?
+### Why does my tattoo stencil print the wrong size?
 
-The print was scaled to fit the page, usually in the printer's own app or the print dialog. Print at 100% (actual size). If the ruler still measures short, run Trueline's size check once to correct that printer.
+Most often the print was scaled to fit the page, in the printer's own app or in the print dialog, so it comes out smaller than the size you set. Print at 100% (actual size). If the ruler still measures short or long, run Trueline's size check once to correct that printer.
 
 ### Do PNG and PDF exports keep the size?
 
