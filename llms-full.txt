@@ -873,7 +873,7 @@ Open one stencil, tap Print, then under On the same sheet tap Add another stenci
 Set its width and print: Trueline splits it across sheets with overlap and crosshairs, labeled A1, A2 and so on. Any one sheet can be printed again on its own. Roll printers such as the Phomemo TA81 get one long strip.
 
 ### Can I send it to Procreate or a cutting machine?
-Export › SVG gives the lines as vector shapes at their real size. PNG, JPEG and PDF carry their real size too, so apps that read it open them at the size you set.
+For Procreate, export a PNG: turn on the transparent background in Settings, and only the lines come across. Procreate can’t open SVG files. For Illustrator or a cutting machine, Export › SVG gives the lines as vector shapes at their real size. PNG, JPEG and PDF carry their real size too, so apps that read it open them at the size you set.
 
 ## Your stencils
 
