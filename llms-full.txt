@@ -401,7 +401,7 @@ The printed lines are ink too, so they get traced along with the words. The slid
 
 ![The same note on blue-ruled paper twice: as photographed, where the stencil has black lines through the words, and with Exposure and Brightness all the way up, where only the words are left](https://coderalert0.github.io/trueline-site/img/guides/ruled-paper-brightened.jpg "Top: the photo as taken, and its stencil. Bottom: the same photo with Exposure and Brightness all the way up, and its stencil.")
 
-Black pen is dark enough for this, even in a photo that came out too dark. Blue ballpoint is lighter and can lose thin strokes, and pencil fades out along with the lines. If the writing starts to go, trace the words onto plain paper with a black pen and photograph that.
+Black pen is dark enough for this, even in a photo that came out too dark. With blue ballpoint, try Exposure alone first: on our test note it cleared the lines and kept the words, while full Brightness wiped out a light blue pen. Pencil fades out along with the lines. If the writing starts to go, trace the words onto plain paper with a black pen and photograph that.
 
 ## 4. Pick a size that stays readable
 
