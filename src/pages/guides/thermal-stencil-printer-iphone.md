@@ -33,7 +33,7 @@ These printers don't publish how to drive them, so Trueline hands them the image
 1. In Trueline, set the stencil's width, tap **Print** and choose your printer under Printer.
 2. Share the PDF or the images to the printer's app.
 3. In that app, print at **100%** (actual size), not Fit to page. The image is already exactly as wide as the paper, so nothing needs scaling.
-4. Measure the ruler printed on the sheet. If your printer scales anyway, print Trueline's size-check page once, measure its square and enter what you measured: every later print is corrected for that printer.
+4. Measure the 4 in ruler printed on the sheet. If your printer scales anyway, open **Print › Check print size**, tap **Enter what I measured** and type the ruler's length: every later print is corrected for that printer. (The size-check page itself prints over AirPrint only.) To measure again later, tap **Reset** and print a new sheet first.
 
 If your printer needs a mirrored image, turn on **Flip for this printer** in Print; Trueline remembers it for that printer.
 

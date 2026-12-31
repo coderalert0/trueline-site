@@ -1,6 +1,6 @@
 # How to print a tattoo stencil at the right size
 
-> Set the width on skin first, then print at 100% (actual size), never Fit to page. Measure the ruler on the sheet; if your printer still scales, print a size-check page once, measure its square and enter the measurement so every later print is corrected. Big pieces go across several sheets with crosshairs instead of being shrunk.
+> Set the width on skin first, then print at 100% (actual size), never Fit to page. Measure the 4 in ruler on the sheet; if your printer still scales, enter what you measured once and every later print is corrected. Big pieces go across several sheets with crosshairs instead of being shrunk.
 
 Source page: https://coderalert0.github.io/trueline-site/print-a-tattoo-stencil-at-the-right-size.html
 Checked against its sources on December 18, 2026. Published by Trueline, the tattoo stencil maker for iPad and iPhone.
@@ -27,7 +27,11 @@ In Trueline, type the stencil's width in inches or centimeters and tap **Apply s
 
 ## 3. Check it once with the ruler
 
-Every sheet carries a ruler. Measure it. If it's off, open **Print › Check print size**, print the size-check page, measure its square and enter what you measured. Trueline corrects every later print for that printer. If the 4 in square measures less than about 3 7/8 in, look for a Fit to page setting first: a printer's own drift is usually smaller than that. (Turn the ruler off afterwards to save that strip of paper if you like.)
+Every sheet carries a ruler. Measure it. If it's off, open **Print › Check print size**, print the size-check page, measure its square and enter what you measured. Trueline corrects every later print for that printer.
+
+The size-check page prints over AirPrint only. On a Phomemo M08F, or through a printer's own app, measure the 4 in ruler on a printed sheet and enter that length instead. If a correction is already saved, tap **Reset** and print the sheet again before you measure, because the ruler is corrected too.
+
+If the 4 in square or ruler measures less than about 3 7/8 in, look for a Fit to page setting first: a printer's own drift is usually smaller than that. (Turn the ruler off afterwards to save that strip of paper if you like.)
 
 ## 4. Big pieces: tile, don't shrink
 
